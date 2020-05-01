@@ -15,7 +15,7 @@ You do not need to convert the `String` too. This is a feature provided by Fiddl
 
 Arrays are converted to the default type. If the argument type is not the default type, you must convert it manually. You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
 
-A convenient `inquiry` methods are provided for passing a pointer as an argument. But keep in mind that this is not always perfect. If you need a "pointer of pointers", you have to do it yourself.
+`inquiry` methods are provided for passing a pointer as an argument. But keep in mind that this is not always perfect. If you need a "pointer of pointers", you have to do it yourself.
 
 7. Write some tests if possible.
 
