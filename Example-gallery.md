@@ -200,5 +200,15 @@ GR.heatmap(z)
 
 ![image](https://user-images.githubusercontent.com/5798442/80854477-a5434b80-8c73-11ea-8a77-8f6f23085781.png)
 
+```ruby
+n = 1_000_000
+x = Numo::DFloat.new(n).rand_norm
+y = Numo::DFloat.new(n).rand_norm
+
+GR.shade(x, y)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80854645-c48ea880-8c74-11ea-8364-7351e11b60c7.png)
+
 ## Images
 ## Isosurfaces
