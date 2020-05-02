@@ -63,6 +63,16 @@ GR.scatter(x, y, s, c)
 
 ![](https://user-images.githubusercontent.com/5798442/80852185-850a9100-8c61-11ea-8e41-3a49cae38b9d.png)
 
+```ruby
+x = 2 * Numo::DFloat.new(100).rand - 1
+y = 2 * Numo::DFloat.new(100).rand - 1
+z = 2 * Numo::DFloat.new(100).rand - 1
+c = 999 * Numo::DFloat.new(100).rand + 1
+GR.scatter3(x, y, z, c)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852233-e3d00a80-8c61-11ea-805a-2b1356425dba.png)
+
 ## Stem Plots
 ## Histograms
 ## Contour Plots
