@@ -43,6 +43,26 @@ GR.polar(angles, radii)
 ![](https://user-images.githubusercontent.com/5798442/80851874-47a50400-8c5f-11ea-89ff-1186d5942801.png)
 
 ## Scatter Plots
+
+```ruby
+x = Numo::DFloat.linspace(0, 1, 51)
+y = x - x**2
+s = x * 200
+GR.scatter(x, y, s)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852173-73c18480-8c61-11ea-9625-cdaf4c07a659.png)
+
+```ruby
+x = Numo::DFloat.linspace(0, 1, 51)
+y = x - x**2
+s = Numo::DFloat.linspace(50, 300, x.size)
+c = Numo::DFloat.linspace(0, 255, x.size)
+GR.scatter(x, y, s, c)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852185-850a9100-8c61-11ea-8e41-3a49cae38b9d.png)
+
 ## Stem Plots
 ## Histograms
 ## Contour Plots
