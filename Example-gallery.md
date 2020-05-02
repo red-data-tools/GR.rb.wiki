@@ -147,6 +147,17 @@ GR.tricont(x, y, z)
 ![](https://user-images.githubusercontent.com/5798442/80852926-96569c00-8c67-11ea-889d-852b585ceafc.png)
 
 ## Surface Plots
+
+```ruby
+x = 8 * Numo::DFloat.new(100).rand - 4
+y = 8 * Numo::DFloat.new(100).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
+GR.surface(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80854132-9dce7300-8c70-11ea-9ae6-3d4a7a0d2f88.png)
+
 ## Heatmaps
 ## Images
 ## Isosurfaces
