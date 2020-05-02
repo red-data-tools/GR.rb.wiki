@@ -1,1 +1,1 @@
-Welcome to the GR.rb wiki!
+[[Example Gallery]]
