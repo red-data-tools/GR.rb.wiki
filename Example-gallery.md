@@ -211,7 +211,7 @@ GR.shade(x, y)
 ## Images
 
 ```ruby
-x = Numo::DFloat.linspace(-2, 2, 20)
+x = Numo::DFloat.linspace(-1, 1, 0)
 y = Numo::DFloat.linspace(0, Math::PI, 30)
 z = Numo::NMath.sin(x.expand_dims(0).transpose) + Numo::NMath.cos(y)
 
@@ -221,3 +221,12 @@ GR.imshow(z)
 ![](https://user-images.githubusercontent.com/5798442/80857969-2bba5600-8c91-11ea-850c-e682ebf1f843.png)
 
 ## Isosurfaces
+
+```ruby
+s = Numo::DFloat.linspace(-1, 1, 50)
+v = 1 - ((s ** 2 + (s ** 2).expand_dims(0).transpose).expand_dims(2) + s.reshape(1,1,true) ** 2 ) ** 0.5
+
+GR.isosurface(v)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80867161-94bfbf00-8ccd-11ea-9405-9293634ae030.png)
