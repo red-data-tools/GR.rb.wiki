@@ -108,6 +108,7 @@ GR.hexbin(x, y)
 x = 8 * Numo::DFloat.new(60).rand - 4
 y = 8 * Numo::DFloat.new(60).rand - 4
 z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
 GR.contour(x, y, z)
 ```
 
@@ -119,10 +120,31 @@ _y = Numo::DFloat.linspace(0, Math::PI, 100)
 x = (_x.expand_dims(0) * Numo::DFloat.ones(_y.size, 1)).flatten
 y = (_y.expand_dims(1) * Numo::DFloat.ones(1, _x.size)).flatten
 z = (Numo::NMath.sin(x) + Numo::NMath.cos(y)).flatten
+
 GR.contour(x, y, z)
 ```
 
 ![](https://user-images.githubusercontent.com/5798442/80852673-50003d80-8c65-11ea-95bf-ddd3d363692a.png)
+
+```ruby
+x = 8 * Numo::DFloat.new(100).rand - 4
+y = 8 * Numo::DFloat.new(100).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
+GR.contourf(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852853-eb45e280-8c66-11ea-857b-4abfd5675374.png)
+
+```ruby
+x = 8 * Numo::DFloat.new(300).rand - 4
+y = 8 * Numo::DFloat.new(300).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
+GR.tricont(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852926-96569c00-8c67-11ea-889d-852b585ceafc.png)
 
 ## Surface Plots
 ## Heatmaps
