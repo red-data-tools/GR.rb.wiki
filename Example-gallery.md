@@ -115,11 +115,9 @@ GR.contour(x, y, z)
 ![image](https://user-images.githubusercontent.com/5798442/80852802-635fd880-8c66-11ea-90e8-bd8f6489d3ca.png)
 
 ```ruby
-_x = Numo::DFloat.linspace(-2, 2, 100)
-_y = Numo::DFloat.linspace(0, Math::PI, 100)
-x = (_x.expand_dims(0) * Numo::DFloat.ones(_y.size, 1)).flatten
-y = (_y.expand_dims(1) * Numo::DFloat.ones(1, _x.size)).flatten
-z = (Numo::NMath.sin(x) + Numo::NMath.cos(y)).flatten
+x = Numo::DFloat.linspace(-2, 2, 100)
+y = Numo::DFloat.linspace(0, Math::PI, 100)
+z = Numo::NMath.sin(x.expand_dims(0).transpose) + Numo::NMath.cos(y)
 
 GR.contour(x, y, z)
 ```
