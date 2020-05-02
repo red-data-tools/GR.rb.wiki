@@ -1,1 +1,1 @@
-[[Example Gallery]]
+* [[Example Gallery]]
