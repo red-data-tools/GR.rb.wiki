@@ -158,6 +158,47 @@ GR.surface(x, y, z)
 
 ![](https://user-images.githubusercontent.com/5798442/80854132-9dce7300-8c70-11ea-9ae6-3d4a7a0d2f88.png)
 
+```ruby
+x = 8 * Numo::DFloat.new(100).rand - 4
+y = 8 * Numo::DFloat.new(100).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
+GR.trisurf(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80854210-264d1380-8c71-11ea-9d9e-7e8182f06c1b.png)
+
+```ruby
+x = 8 * Numo::DFloat.new(1000).rand - 4
+y = 8 * Numo::DFloat.new(1000).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+
+GR.wireframe(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80854250-75934400-8c71-11ea-9278-352c74d97b82.png)
+
+## Volume Rendering
+
+```ruby
+z = Numo::DFloat.new(50, 50, 50).rand_norm
+
+GR.volume(z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80854306-ffdba800-8c71-11ea-984e-192533d0a2ea.png)
+
 ## Heatmaps
+
+```ruby
+x = DFloat.linspace(-2, 2, 40)
+y = DFloat.linspace(0, Math::PI, 20)
+z = NMath.sin(_x.expand_dims(0).transpose) + NMath.cos(y)
+
+GR.heatmap(z)
+```
+
+![image](https://user-images.githubusercontent.com/5798442/80854477-a5434b80-8c73-11ea-8a77-8f6f23085781.png)
+
 ## Images
 ## Isosurfaces
