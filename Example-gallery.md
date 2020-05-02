@@ -74,8 +74,56 @@ GR.scatter3(x, y, z, c)
 ![](https://user-images.githubusercontent.com/5798442/80852233-e3d00a80-8c61-11ea-805a-2b1356425dba.png)
 
 ## Stem Plots
+
+```ruby
+x = Numo::DFloat.linspace(-2, 2, 40)
+y = x ** 3 + x ** 2 + x + 6
+GR.stem(x, y)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852331-b0da4680-8c62-11ea-99ee-e393acf86028.png)
+
 ## Histograms
+
+```ruby
+x = Numo::DFloat.new(10_000).rand_norm
+
+GR.histogram(x)
+```
+
+![image](https://user-images.githubusercontent.com/5798442/80852386-1f1f0900-8c63-11ea-91e6-a01d9c2530cb.png)
+
+```ruby
+x = Numo::DFloat.new(10_000).rand_norm
+y = Numo::DFloat.new(10_000).rand_norm
+
+GR.hexbin(x, y)
+```
+
+![image](https://user-images.githubusercontent.com/5798442/80852515-2a266900-8c64-11ea-8eec-84fa20379174.png)
+
 ## Contour Plots
+
+```ruby
+x = 8 * Numo::DFloat.new(60).rand - 4
+y = 8 * Numo::DFloat.new(60).rand - 4
+z = Numo::NMath.sin(x) + Numo::NMath.cos(y)
+GR.contour(x, y, z)
+```
+
+![image](https://user-images.githubusercontent.com/5798442/80852802-635fd880-8c66-11ea-90e8-bd8f6489d3ca.png)
+
+```ruby
+_x = Numo::DFloat.linspace(-2, 2, 100)
+_y = Numo::DFloat.linspace(0, Math::PI, 100)
+x = (_x.expand_dims(0) * Numo::DFloat.ones(_y.size, 1)).flatten
+y = (_y.expand_dims(1) * Numo::DFloat.ones(1, _x.size)).flatten
+z = (Numo::NMath.sin(x) + Numo::NMath.cos(y)).flatten
+GR.contour(x, y, z)
+```
+
+![](https://user-images.githubusercontent.com/5798442/80852673-50003d80-8c65-11ea-95bf-ddd3d363692a.png)
+
 ## Surface Plots
 ## Heatmaps
 ## Images
