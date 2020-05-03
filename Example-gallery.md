@@ -1,3 +1,7 @@
+## Getting ready
+
+you'll need the `ruby-gr`, `numo-narray` gems.
+
 ```ruby
 require 'gr/plot'
 require 'numo/narray'
