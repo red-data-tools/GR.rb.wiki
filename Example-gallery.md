@@ -193,7 +193,7 @@ GR.volume(z)
 ```ruby
 x = Numo::DFloat.linspace(-2, 2, 40)
 y = Numo::DFloat.linspace(0, Math::PI, 20)
-z = Numo::NMath.sin(_x.expand_dims(0).transpose) + Numo::NMath.cos(y)
+z = Numo::NMath.sin(x).expand_dims(0).transpose + Numo::NMath.cos(y)
 
 GR.heatmap(z)
 ```
