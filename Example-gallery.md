@@ -213,9 +213,9 @@ GR.shade(x, y)
 ## Images
 
 ```ruby
-x = Numo::DFloat.linspace(-1, 1, 0)
+x = Numo::DFloat.linspace(-1, 1, 20)
 y = Numo::DFloat.linspace(0, Math::PI, 30)
-z = Numo::NMath.sin(x.expand_dims(0).transpose) + Numo::NMath.cos(y)
+z = Numo::NMath.sin(x).expand_dims(0).transpose + Numo::NMath.cos(y)
 
 GR.imshow(z)
 ```
