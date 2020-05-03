@@ -118,8 +118,8 @@ GR.contour(x, y, z)
 x = Numo::DFloat.linspace(-2, 2, 100)
 y = Numo::DFloat.linspace(0, Math::PI, 100)
 z = Numo::NMath.sin(x.expand_dims(0).transpose) + Numo::NMath.cos(y)
-x2 = (x.expand_dims(0) * DFloat.ones(y.size, 1)).flatten
-y2 = (y.expand_dims(1) * DFloat.ones(1, x.size)).flatten
+x2 = (x.expand_dims(0) * Numo::DFloat.ones(y.size, 1)).flatten
+y2 = (y.expand_dims(1) * Numo::DFloat.ones(1, x.size)).flatten
 
 GR.contour(x2, y2, z)
 ```
