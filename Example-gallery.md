@@ -87,6 +87,14 @@ GR.stem(x, y)
 
 ![](https://user-images.githubusercontent.com/5798442/80852331-b0da4680-8c62-11ea-99ee-e393acf86028.png)
 
+## Bar Plots
+
+```
+continents = ["Africa", "America", "Asia", "Europe", "Oceania"]
+population_2010 = [1044, 944, 4170, 735, 36]
+GR.barplot(continents, population_2010)
+```
+
 ## Histograms
 
 ```ruby
