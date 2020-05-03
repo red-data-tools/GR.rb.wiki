@@ -225,7 +225,7 @@ GR.imshow(z)
 ## Isosurfaces
 
 ```ruby
-s = Numo::DFloat.linspace(-1, 1, 50)
+s = Numo::DFloat.linspace(-0.6, 0.6, 50)
 v = 1 - ((s**2 +  (s**2).expand_dims(0).transpose).expand_dims(2) + s.reshape(1, 1, true)**2)**0.5
 
 GR.isosurface(v)
