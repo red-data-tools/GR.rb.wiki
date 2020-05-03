@@ -52,6 +52,7 @@ GR.polar(angles, radii)
 x = Numo::DFloat.linspace(0, 1, 51)
 y = x - x**2
 s = x * 200
+
 GR.scatter(x, y, s)
 ```
 
@@ -62,6 +63,7 @@ x = Numo::DFloat.linspace(0, 1, 51)
 y = x - x**2
 s = Numo::DFloat.linspace(50, 300, x.size)
 c = Numo::DFloat.linspace(0, 255, x.size)
+
 GR.scatter(x, y, s, c)
 ```
 
@@ -72,6 +74,7 @@ x = 2 * Numo::DFloat.new(100).rand - 1
 y = 2 * Numo::DFloat.new(100).rand - 1
 z = 2 * Numo::DFloat.new(100).rand - 1
 c = 999 * Numo::DFloat.new(100).rand + 1
+
 GR.scatter3(x, y, z, c)
 ```
 
@@ -82,6 +85,7 @@ GR.scatter3(x, y, z, c)
 ```ruby
 x = Numo::DFloat.linspace(-2, 2, 40)
 y = x ** 3 + x ** 2 + x + 6
+
 GR.stem(x, y)
 ```
 
