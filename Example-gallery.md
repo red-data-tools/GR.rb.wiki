@@ -121,7 +121,7 @@ x = (_x.expand_dims(0) * Numo::DFloat.ones(_y.size, 1)).flatten
 y = (_y.expand_dims(1) * Numo::DFloat.ones(1, _x.size)).flatten
 z = (Numo::NMath.sin(x) + Numo::NMath.cos(y)).flatten
 
-GR.contour(x2, y2, z)
+GR.contour(x, y, z)
 ```
 
 ![](https://user-images.githubusercontent.com/5798442/80852673-50003d80-8c65-11ea-95bf-ddd3d363692a.png)
