@@ -173,6 +173,10 @@ GR.hexbin(x, y)
 
 ## contour
 
+Draw a contour plot.
+
+* levels: Integer
+
 ```ruby
 x = 8 * Numo::DFloat.new(60).rand - 4
 y = 8 * Numo::DFloat.new(60).rand - 4
