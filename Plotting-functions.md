@@ -309,6 +309,10 @@ GR.heatmap(z)
 
 ## shade
 
+Draw a point- or line-based heatmap.
+
+* xform 0 1 2 3 4 5
+
 ```ruby
 n = 1_000_000
 x = Numo::DFloat.new(n).rand_norm
