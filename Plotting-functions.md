@@ -309,6 +309,8 @@ GR.heatmap(z)
 
 ![heatmap](https://user-images.githubusercontent.com/5798442/80854477-a5434b80-8c73-11ea-8a77-8f6f23085781.png)
 
+## polarheatmap
+
 ## shade
 
 Draw a point- or line-based heatmap.
