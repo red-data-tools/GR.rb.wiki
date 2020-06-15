@@ -23,7 +23,9 @@ GR.plot(x, y)
 ![plot](https://user-images.githubusercontent.com/5798442/80851620-c1d48900-8c5d-11ea-8c78-376bb3b2d644.png)
 
 ## step
+
 Draw one or more staircase or step plots.
+
 * where: mid pre post
 
 ```ruby
@@ -36,6 +38,8 @@ GR.step(x, y)
 ![step](https://user-images.githubusercontent.com/5798442/80851791-c188bd80-8c5e-11ea-865f-527db1846a61.png)
 
 ## plot3
+
+Draw one or more three-dimensional line plots.
 
 ```ruby
 x = Numo::DFloat.linspace(0, 30, 1000)
