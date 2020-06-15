@@ -1,3 +1,5 @@
+## Mutiple line plots
+
 ```ruby
 x = Numo::DFloat.linspace(0, 10, 1001)
 y1 = Numo::NMath.sin(x)
