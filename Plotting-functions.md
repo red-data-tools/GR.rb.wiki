@@ -125,6 +125,10 @@ GR.stem(x, y)
 
 ## barplot
 
+Draw a bar plot.
+
+* horizontal: true false
+
 ```ruby
 continents = ["Africa", "America", "Asia", "Europe", "Oceania"]
 population_2010 = [1044, 944, 4170, 735, 36]
