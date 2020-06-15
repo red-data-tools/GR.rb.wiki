@@ -201,6 +201,10 @@ GR.contour(x, y, z)
 
 ## contourf
 
+Draw a filled contour plot.
+
+* levels: Integer
+
 ```ruby
 x = 8 * Numo::DFloat.new(100).rand - 4
 y = 8 * Numo::DFloat.new(100).rand - 4
