@@ -154,6 +154,8 @@ GR.histogram(x)
 
 ![histogram](https://user-images.githubusercontent.com/5798442/80852386-1f1f0900-8c63-11ea-91e6-a01d9c2530cb.png)
 
+## polarhistogram
+
 ## hexbin
 
 Draw a hexagon binning plot.
