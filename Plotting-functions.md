@@ -142,6 +142,10 @@ GR.barplot(continents, population_2010)
 
 ## histogram
 
+Draw a histogram of data.
+
+* nbins: Integer
+
 ```ruby
 x = Numo::DFloat.new(10_000).rand_norm
 
