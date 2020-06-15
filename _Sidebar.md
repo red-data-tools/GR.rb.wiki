@@ -8,5 +8,5 @@ User's Guide
 
 For developers
 
-10. [[OverView of GR.rb]]
-10. [[How to Update GR.rb]]
+1. [[OverView of GR.rb]]
+1. [[How to Update GR.rb]]
