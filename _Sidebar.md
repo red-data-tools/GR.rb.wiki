@@ -9,5 +9,4 @@ User's Guide
 For developers
 
 1. [[OverView of GR.rb]]
-1. DSL
 1. [[How to Update GR.rb]]
