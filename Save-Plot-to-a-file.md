@@ -1,4 +1,4 @@
-## Save Plot to image files
+## Save Plot to a image file
 
 ```ruby
 require 'fileutils'
@@ -32,4 +32,4 @@ GR.savefig('savefig/image.svg')
 # GR.savefig('savefig/image.svg', title: 'SVG')
 ```
 
-## Save Plot to video files
+## Save Plot to a video file
