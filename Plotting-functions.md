@@ -53,6 +53,8 @@ GR.plot3(x, y, z)
 
 ## polar
 
+Draw one or more polar plots.
+
 ```ruby
 angles = Numo::DFloat.linspace(0, 2 * Math::PI, 40)
 radii = Numo::DFloat.linspace(0, 20, 40)
