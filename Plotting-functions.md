@@ -11,6 +11,8 @@ require 'numo/narray'
 
 ## plot
 
+Draw one or more line plots.
+
 ```ruby
 x = Numo::DFloat.linspace(0, 10, 1001)
 y = Numo::NMath.sin(x)
@@ -21,6 +23,8 @@ GR.plot(x, y)
 ![plot](https://user-images.githubusercontent.com/5798442/80851620-c1d48900-8c5d-11ea-8c78-376bb3b2d644.png)
 
 ## step
+Draw one or more staircase or step plots.
+* where: mid, pre, post
 
 ```ruby
 x = Numo::DFloat.linspace(0, 10, 51)
