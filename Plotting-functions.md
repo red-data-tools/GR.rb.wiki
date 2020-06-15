@@ -217,6 +217,8 @@ GR.contourf(x, y, z)
 
 ## tricont
 
+Draw a triangular contour plot.
+
 ```ruby
 x = 8 * Numo::DFloat.new(300).rand - 4
 y = 8 * Numo::DFloat.new(300).rand - 4
@@ -230,6 +232,8 @@ GR.tricont(x, y, z)
 # Surface Plots
 
 ## surface
+
+Draw a three-dimensional surface plot.
 
 * keyword arguments
   * accelerate
@@ -246,6 +250,8 @@ GR.surface(x, y, z)
 
 ## trisurf
 
+Draw a triangular surface plot.
+
 ```ruby
 x = 8 * Numo::DFloat.new(100).rand - 4
 y = 8 * Numo::DFloat.new(100).rand - 4
@@ -257,6 +263,8 @@ GR.trisurf(x, y, z)
 ![trisurf](https://user-images.githubusercontent.com/5798442/80854210-264d1380-8c71-11ea-9d9e-7e8182f06c1b.png)
 
 ## wireframe
+
+Draw a three-dimensional wireframe plot.
 
 ```ruby
 x = 8 * Numo::DFloat.new(1000).rand - 4
@@ -272,8 +280,9 @@ GR.wireframe(x, y, z)
 
 ## volume
 
-* keyword arguments
-  * algorithm
+Draw a the three-dimensional array v, using volume rendering.
+
+* algorithm: 0 1 2
 
 ```ruby
 z = Numo::DFloat.new(50, 50, 50).rand_norm
