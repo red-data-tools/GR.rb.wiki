@@ -1,4 +1,4 @@
-# Getting ready
+## Getting ready
 
 you'll need the `ruby-gr`, `numo-narray` gems.
 
