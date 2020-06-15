@@ -327,6 +327,8 @@ GR.shade(x, y)
 
 ## imshow
 
+Draw an image.
+
 ```ruby
 x = Numo::DFloat.linspace(-1, 1, 20)
 y = Numo::DFloat.linspace(0, Math::PI, 30)
@@ -340,6 +342,8 @@ GR.imshow(z)
 # Isosurfaces
 
 ## isosurface
+
+Draw an isosurface.
 
 ```ruby
 s = Numo::DFloat.linspace(-0.6, 0.6, 50)
