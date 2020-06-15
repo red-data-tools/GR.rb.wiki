@@ -156,6 +156,10 @@ GR.histogram(x)
 
 ## hexbin
 
+Draw a hexagon binning plot.
+
+* nbins: Integer
+
 ```ruby
 x = Numo::DFloat.new(10_000).rand_norm
 y = Numo::DFloat.new(10_000).rand_norm
