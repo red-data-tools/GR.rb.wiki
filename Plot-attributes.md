@@ -1,5 +1,5 @@
-Currently the plot attribute is provided as a keyword argument.
-This page is besed on GRUtils.jl
+* Currently the plot attribute is provided as a keyword argument.
+* This page is besed on [GRUtils.jl](https://heliosdrm.github.io/GRUtils.jl).
 
 # Axis guides
 
