@@ -24,7 +24,7 @@ GR.plot(x, y)
 
 ## step
 Draw one or more staircase or step plots.
-* where: mid, pre, post
+* where: mid pre post
 
 ```ruby
 x = Numo::DFloat.linspace(0, 10, 51)
