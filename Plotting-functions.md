@@ -93,6 +93,8 @@ GR.scatter(x, y, s, c)
 
 ## scatter3
 
+Draw a three-dimensional scatter plot.
+
 ```ruby
 x = 2 * Numo::DFloat.new(100).rand - 1
 y = 2 * Numo::DFloat.new(100).rand - 1
@@ -107,6 +109,8 @@ GR.scatter3(x, y, z, c)
 # Stem Plots
 
 ## stem
+
+Draw a stem plot.
 
 ```ruby
 x = Numo::DFloat.linspace(-2, 2, 40)
