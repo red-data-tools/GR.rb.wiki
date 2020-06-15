@@ -1,4 +1,4 @@
-
+* The skeleton of the project is based on the wonderful works of Andrew Kane.
 
 ```
   +--------------------+  +--------------------+
