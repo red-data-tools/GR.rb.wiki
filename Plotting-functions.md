@@ -66,6 +66,8 @@ GR.polar(angles, radii)
 
 # Scatter Plots
 
+Draw a scatter plot.
+
 ## scatter
 
 ```ruby
