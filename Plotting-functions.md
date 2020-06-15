@@ -295,6 +295,8 @@ GR.volume(z)
 
 ## heatmap
 
+Draw a heatmap.
+
 ```ruby
 x = Numo::DFloat.linspace(-2, 2, 40)
 y = Numo::DFloat.linspace(0, Math::PI, 20)
