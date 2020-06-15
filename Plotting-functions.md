@@ -66,9 +66,9 @@ GR.polar(angles, radii)
 
 # Scatter Plots
 
-Draw a scatter plot.
-
 ## scatter
+
+Draw a scatter plot.
 
 ```ruby
 x = Numo::DFloat.linspace(0, 1, 51)
