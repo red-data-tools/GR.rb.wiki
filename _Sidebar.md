@@ -4,7 +4,7 @@ User's Guide
 1. [[Plot attributes]]
 1. [[Multiple plots]]
 1. [[Multiple subplots]]
-1. [[Save Plot to image file]]
+1. [[Save Plot to a file]]
 
 For developers
 
