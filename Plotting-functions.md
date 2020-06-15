@@ -235,8 +235,7 @@ GR.tricont(x, y, z)
 
 Draw a three-dimensional surface plot.
 
-* keyword arguments
-  * accelerate
+* accelerate true false
 
 ```ruby
 x = 8 * Numo::DFloat.new(100).rand - 4
