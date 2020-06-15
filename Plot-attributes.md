@@ -6,7 +6,7 @@
 ## title
 Set the plot title as the string.
 
-## figsize
+## figsize size
 
 ## xlabel, ylabel, zlabel
 Set the X, Y or Z axis labels as the string.
