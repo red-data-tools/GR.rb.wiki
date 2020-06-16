@@ -1,5 +1,7 @@
 ## Subplots
 
+You can use the `subplot` method.
+
 ```ruby
 require 'gr/plot'
 
@@ -13,3 +15,10 @@ GR.plot    x, y, GR.subplot(2, 2, 4)
 ```
 
 ![](https://user-images.githubusercontent.com/5798442/80975253-cfa42d00-8e5c-11ea-8f75-4644a861002a.png)
+
+`subplot` returns a simple hash like this.
+
+```ruby
+GR.subplot(2,2,1)
+=> {:subplot=>[0.0, 0.5, 0.5, 1.0], :clear=>true, :update=>false}
+```
