@@ -2,17 +2,16 @@
 
 1. New version of sciapp/gr is released.
 
-2. Send pull request to homebrew-core to update `libgr` package (optional).
+2. Update packages
+    1. Homebrew: Send pull request to homebrew-core to update `libgr` package (optional).
+    1. Linux: Update the red-data-tools packages (optilnal).
+    1. Windows: Update the MSYS2 package (optional).
 
-3. Update the red-data-tools packages (optilnal).
+3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
 
-4. Update the MSYS2 package (optional).
+4. Update `lib/ffi.rb` in GR, GR3, GRM.
 
-4. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
-
-5. Update `lib/ffi.rb` in GR, GR3, GRM.
-
-6. Update `gr.rb` and `gr3.rb`.
+5. Update `gr.rb` and `gr3.rb`.
 
 * Implicit type conversion - Fiddle's rule
   * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
@@ -28,8 +27,8 @@
   * `inquiry` methods are provided for passing a pointer as an argument. 
   * If you need a "pointer of pointer", you have to handle it yourself.
 
-7. Add some tests if possible.
+6. Add some tests if possible.
 
-8. Leave it for a few days to check if sciapp team does not release a minor update. 
+7. Leave it for a few days to check if sciapp team does not release a minor update. 
 
-9. Update the Gem.
+8. Update the Gem.
