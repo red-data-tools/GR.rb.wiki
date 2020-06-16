@@ -1,6 +1,6 @@
 Welcome to GR.rb wiki!
 
-See the article in the sidebar on the right ➡️ 
+Please select the article in the sidebar on the right :arrow_right: :arrow_right: :arrow_right:
 
 ## About GR
 
