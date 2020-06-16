@@ -3,11 +3,7 @@
 If you are using `GR::Plot`, call `savefig` method. 
 
 ```ruby
-require 'fileutils'
 require 'gr/plot'
-
-Dir.chdir(__dir__)
-FileUtils.mkdir_p 'savefig'
 
 x = [1, 2, 3, 4, 5]
 y = [1, 8, 27, 64, 125]
