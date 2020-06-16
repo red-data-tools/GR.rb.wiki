@@ -13,12 +13,12 @@
 
 5. Update `gr.rb` and `gr3.rb`.
 
-* Implicit type conversion - Fiddle's rule
+* Fiddle's implicit type conversion
   * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
   * You do not need to convert the `String`.
   * Be careful if you want to pass an array or a pointer as an argument. 
 
-* Implicit type conversion - GR.rb's rule
+* GR.rb's implicit type conversion
   * Arrays are converted to the default type. 
   * If the argument type is not the default type, you must convert it manually. 
   * You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
@@ -31,4 +31,4 @@
 
 7. Leave it for a few days to check if sciapp team does not release a minor update. 
 
-8. Release a new version of gem.
+8. Release a new version of the gem.
