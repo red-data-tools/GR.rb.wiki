@@ -14,12 +14,12 @@
 
 6. Update `gr.rb` and `gr3.rb`.
 
-* Fiddle rule
+* Implicit type conversion - Fiddle's rule
   * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
   * You do not need to convert the `String`.
   * Be careful if you want to pass an array or a pointer as an argument. 
 
-* GR.rb rule
+* Implicit type conversion - GR.rb's rule
   * Arrays are converted to the default type. 
   * If the argument type is not the default type, you must convert it manually. 
   * You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
