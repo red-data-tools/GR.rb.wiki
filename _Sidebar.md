@@ -1,5 +1,6 @@
 User's Guide
 
+[[HOME]]
 1. [[Plotting functions]]
 1. [[Plot attributes]]
 1. [[Multiple plots]]
