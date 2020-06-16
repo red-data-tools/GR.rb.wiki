@@ -6,6 +6,15 @@ See the article in the sidebar on the right ➡️
 
 GR is a cross-language visualization framework developed by Josef Heinen of the Julich Research Institute. 
 
+* high speed
+* lightweight
+* Supports both 2D and 3D
+* actively developed
+
+## About GR.rb
+
+
+
 ## Features
 
 * Support for Jupyter Notebook and Jupyter Lab. 
