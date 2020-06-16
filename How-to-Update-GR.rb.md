@@ -1,24 +1,35 @@
-1. Start when a new version of sciapp/gr is released.
+## Workflow
 
-2. Send pull request to update homebrew libgr package.
+1. New version of sciapp/gr is released.
 
-3. Update red-data-tools package if possible.
+2. Send pull request to homebrew-core to update `libgr` package (optional).
+
+3. Update the red-data-tools packages (optilnal).
+
+4. Update the MSYS2 package (optional).
 
 4. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
 
-5. Update `ffi.rb`
+5. Update `lib/ffi.rb` in GR, GR3, GRM.
 
 6. Update `gr.rb` and `gr3.rb`.
 
-Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
-You do not need to convert the `String` too. This is a feature provided by Fiddle. But, be careful if you want to pass an array or a pointer as an argument. 
+* Fiddle rule
+  * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
+  * You do not need to convert the `String`.
+  * Be careful if you want to pass an array or a pointer as an argument. 
 
-Arrays are converted to the default type. If the argument type is not the default type, you must convert it manually. You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
+* GR.rb rule
+  * Arrays are converted to the default type. 
+  * If the argument type is not the default type, you must convert it manually. 
+  * You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
 
-`inquiry` methods are provided for passing a pointer as an argument. But keep in mind that this is not always perfect. If you need a "pointer of pointer", you have to do it yourself.
+* GR.rb DSL
+  * `inquiry` methods are provided for passing a pointer as an argument. 
+  * If you need a "pointer of pointer", you have to handle it yourself.
 
-7. Write some tests if possible.
+7. Add some tests if possible.
 
-8. Leave it for a few days.
+8. Leave it for a few days to check if sciapp team does not release a minor update. 
 
 9. Update the Gem.
