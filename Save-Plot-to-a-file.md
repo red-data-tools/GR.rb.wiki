@@ -11,34 +11,52 @@ y = [1, 8, 27, 64, 125]
 GR.plot(x, y)
 ```
 
+You can specify the format by file name or extension.
+`png` `ps` `gif` `bmp` `jpg` `tiff` `pdf` `svg`
+
 ```ruby
-GR.savefig('image.pdf')
-GR.savefig('image.ps')
-GR.savefig('image.gif')
-GR.savefig('image.bmp')
-GR.savefig('image.jpg')
 GR.savefig('image.png')
-GR.savefig('image.tiff')
-GR.savefig('image.svg')
 ```
 
 You can add keyword values.
 
 ```ruby
-GR.savefig('image.pdf', title: 'PDF')
-GR.savefig('image.ps', title: 'PS')
-GR.savefig('image.gif', title: 'GIF')
-GR.savefig('image.bmp', title: 'BMP')
-GR.savefig('image.jpg', title: 'JPG')
 GR.savefig('image.png', title: 'PNG')
-GR.savefig('image.tiff', title: 'TIFF')
-GR.savefig('image.svg', title: 'SVG')
 ```
+
+If you are working with low-level API, use `beginprint` and `endprint`.
+
+```ruby
+GR.beginprint("image.png")
+# plot something nice...
+GR.endprint
+```
+
+Note: The format of images and videos that can be output by GR depends on the build.
 
 ## Save Plot to a video file
 
-`beginprint` `endprint`
+Use `beginprint` and `endprint`. 
 
 ```ruby
+require 'gr/plot'
 
+x = []; y = []; z = []
+
+GR.beginprint("video.gif")
+              
+500.times do |i|
+  z <<  i / 100.0
+  x <<  i**2 * Math.sin(i * Math::PI / 10.0) / 100.0
+  y <<  i**2 * Math.cos(i * Math::PI / 10.0) / 100.0
+
+  GR.plot3(x, y, z, 'p', title: "i = #{i}")
+  GR.updatews
+  sleep 0.005
+end
+
+GR.endprint
 ```
+
+![video](https://i.imgur.com/NXnh7BY.gif)
+
