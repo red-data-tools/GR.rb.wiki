@@ -31,4 +31,4 @@
 
 7. Leave it for a few days to check if sciapp team does not release a minor update. 
 
-8. Update the Gem.
+8. Release the Gem.
