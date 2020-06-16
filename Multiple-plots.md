@@ -30,3 +30,6 @@ GR.plot(
 )
 ```
 ![](https://user-images.githubusercontent.com/5798442/84570158-8c779b00-adc6-11ea-9a86-71af7f25dc23.png)
+
+### known issue
+https://github.com/red-data-tools/GR.rb/issues/27
