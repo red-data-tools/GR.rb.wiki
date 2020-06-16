@@ -13,8 +13,7 @@ GR is a cross-language visualization framework developed by Josef Heinen of the 
 
 ## About GR.rb
 
-GR.rb is binding to GR.
+GR.rb is binding to GR originally created by kojix2.
 
-## Features
-
-* Support for Jupyter Notebook and Jupyter Lab. 
+* Suport for Jupyter Notebook and Jupyter Lab. 
+* fiddle and fiddley
