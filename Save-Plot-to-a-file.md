@@ -32,7 +32,7 @@ GR.beginprint("image.png")
 GR.endprint
 ```
 
-Note: The format of images and videos that can be output by GR depends on the library you build with.
+Note: Note: The format of images and videos that can be output by GR.rb depends on the library you build. 
 
 ## Save Plot to a video file
 
