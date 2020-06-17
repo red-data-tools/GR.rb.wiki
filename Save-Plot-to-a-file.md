@@ -34,7 +34,7 @@ GR.beginprint("image.png")
 GR.endprint
 ```
 
-Note: Note: The format of images and videos that can be output by GR.rb depends on the library you build. 
+Note: The format of images and videos that can be output by GR.rb depends on the library you link. 
 
 ## Save a video file
 
