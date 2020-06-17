@@ -7,6 +7,8 @@ require 'gr/plot'
 require 'numo/narray'
 ```
 
+
+
 # Line Plots
 
 ## plot
@@ -19,6 +21,30 @@ y = Numo::NMath.sin(x)
 
 GR.plot(x, y)
 ```
+
+[`plot`](wiki/Plotting-functions#plot)
+[`step`](wiki/Plotting-functions#step)
+[`plot3`](wiki/Plotting-functions#plot3)
+[`polar`](wiki/Plotting-functions#polar)
+[`scatter`](wiki/Plotting-functions#scatter)
+[`scatter3`](wiki/Plotting-functions#scatter3)
+[`stem`](wiki/Plotting-functions#stem)
+[`barplot`](wiki/Plotting-functions#barplot)
+[`histogram`](wiki/Plotting-functions#histogram)
+[`polarhistogram`](wiki/Plotting-functions#polarhistogram)
+[`hexbin`](wiki/Plotting-functions#hexbin)
+[`contour`](wiki/Plotting-functions#contour)
+[`contourf`](wiki/Plotting-functions#contourf)
+[`tricont`](wiki/Plotting-functions#tricont)
+[`surface`](wiki/Plotting-functions#surface)
+[`trisurf`](wiki/Plotting-functions#trisurf)
+[`wireframe`](wiki/Plotting-functions#wireframe)
+[`volume`](wiki/Plotting-functions#volume)
+[`heatmap`](wiki/Plotting-functions#heatmap)
+[`polarheatmap`](wiki/Plotting-functions#polarheatmap)
+[`shade`](wiki/Plotting-functions#shade)
+[`imshow`](wiki/Plotting-functions#imshow)
+[`isosurface`](wiki/Plotting-functions#isosurface)
 
 ![plot](https://user-images.githubusercontent.com/5798442/80851620-c1d48900-8c5d-11ea-8c78-376bb3b2d644.png)
 
