@@ -1,6 +1,6 @@
 There are two layers to the GR.rb API. 
 
-#### GR::Plot - A simple, matlab-style API. 
+### GR::Plot - A simple, matlab-style API. 
 
 ```ruby
 require 'gr/plot'
@@ -33,7 +33,7 @@ List of vailable functions. See [GR.rb Wiki](https://github.com/red-data-tools/G
 [`imshow`](../wiki/Plotting-functions#imshow)
 [`isosurface`](../wiki/Plotting-functions#isosurface)
 
-#### GR - A module for calling native GR functions.
+### GR - A module for calling native GR functions.
 
 ```ruby
 require 'gr'
@@ -43,7 +43,7 @@ GR.setviewport(0.1, 0.9, 0.1, 0.9)
 GR.setwindow(0.0, 20.0, 0.0, 20.0)
 ```
 
-#### GR3 - A module for calling native GR3 functions.
+### GR3 - A module for calling native GR3 functions.
 
 ```ruby
 require 'gr3'
