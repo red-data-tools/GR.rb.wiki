@@ -1,12 +1,3 @@
-## Getting ready
-
-you'll need the `ruby-gr`, `numo-narray` gems.
-
-```ruby
-require 'gr/plot'
-require 'numo/narray'
-```
-
 [`plot`](Plotting-functions#plot)
 [`step`](Plotting-functions#step)
 [`plot3`](Plotting-functions#plot3)
@@ -30,6 +21,15 @@ require 'numo/narray'
 [`shade`](Plotting-functions#shade)
 [`imshow`](Plotting-functions#imshow)
 [`isosurface`](Plotting-functions#isosurface)
+
+## Getting ready
+
+you'll need the `ruby-gr`, `numo-narray` gems.
+
+```ruby
+require 'gr/plot'
+require 'numo/narray'
+```
 
 # Line Plots
 
