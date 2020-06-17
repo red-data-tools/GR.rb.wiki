@@ -16,7 +16,7 @@ GR.plot    x, y, GR.subplot(2, 2, 4)
 
 ![](https://user-images.githubusercontent.com/5798442/80975253-cfa42d00-8e5c-11ea-8f75-4644a861002a.png)
 
-`subplot` returns a simple hash like this. Why does the GR.rb subplot simply return a Hash, unlike GR.jl? This is because the position of the subplot is better when it can be fine-tuned by a human being.
+`subplot` returns a simple hash like this. Why does the GR.rb subplot simply return a Hash, unlike GR.jl? This is because the position of the subplot is better when it can be fine-tuned by a human being. Tweak the position of the subplot by changing the numbers in the Hash.
 
 ```ruby
 GR.subplot(2,2,1)
