@@ -7,22 +7,7 @@ require 'gr/plot'
 require 'numo/narray'
 ```
 
-
-
-# Line Plots
-
-## plot
-
-Draw one or more line plots.
-
-```ruby
-x = Numo::DFloat.linspace(0, 10, 1001)
-y = Numo::NMath.sin(x)
-
-GR.plot(x, y)
-```
-
-[`plot`](wiki/Plotting-functions#plot)
+[`plot`](Plotting-functions#plot)
 [`step`](wiki/Plotting-functions#step)
 [`plot3`](wiki/Plotting-functions#plot3)
 [`polar`](wiki/Plotting-functions#polar)
@@ -45,6 +30,19 @@ GR.plot(x, y)
 [`shade`](wiki/Plotting-functions#shade)
 [`imshow`](wiki/Plotting-functions#imshow)
 [`isosurface`](wiki/Plotting-functions#isosurface)
+
+# Line Plots
+
+## plot
+
+Draw one or more line plots.
+
+```ruby
+x = Numo::DFloat.linspace(0, 10, 1001)
+y = Numo::NMath.sin(x)
+
+GR.plot(x, y)
+```
 
 ![plot](https://user-images.githubusercontent.com/5798442/80851620-c1d48900-8c5d-11ea-8c78-376bb3b2d644.png)
 
