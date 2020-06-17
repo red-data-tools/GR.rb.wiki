@@ -311,6 +311,16 @@ GR.heatmap(z)
 
 ## polarheatmap
 
+Draw a polar heatmap.
+
+```ruby
+angle = Numo::DFloat.linspace(0, 2*Math::PI, 40)
+radius = Numo::DFloat.linspace(0, 10, 20)
+z = Numo::NMath.sin(angle.expand_dims(0).transpose) * Numo::NMath.cos(radius)
+
+GR.polarheatmap(z)
+```
+
 ## shade
 
 Draw a point- or line-based heatmap.
