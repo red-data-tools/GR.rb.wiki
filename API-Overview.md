@@ -7,7 +7,7 @@ require 'gr/plot'
 GR.plot(x, y)
 ```
 
-List of vailable functions. See [GR.rb Wiki](https://github.com/red-data-tools/GR.rb/wiki) for details.
+List of vailable functions.
 
 [`plot`](../Plotting-functions#plot)
 [`step`](../wiki/Plotting-functions#step)
