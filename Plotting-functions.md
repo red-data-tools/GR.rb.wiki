@@ -321,6 +321,8 @@ z = Numo::NMath.sin(angle.expand_dims(0).transpose) * Numo::NMath.cos(radius)
 GR.polarheatmap(z)
 ```
 
+![polarheatmap](https://user-images.githubusercontent.com/5798442/84844773-16a15700-b086-11ea-96bb-662b3e4c451b.png)
+
 ## shade
 
 Draw a point- or line-based heatmap.
