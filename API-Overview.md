@@ -51,5 +51,3 @@ require 'gr3'
 # For example
 GR3.cameralookat(-3, 2, -2, 0, 0, 0, 0, 0, -1)
 ```
-
-* GR.rb can be used in Jupyter Notebook.
