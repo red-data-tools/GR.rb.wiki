@@ -5,7 +5,7 @@ Want to know how to use it?　See [[Plotting functions]] first.
 
 ## About GR.rb
 
-GR.rb is binding to GR originally created by kojix2.
+GR.rb is binding to the GR Framework originally created by kojix2.
 
 * Suport for Jupyter Notebook and Jupyter Lab. 
 * fiddle and fiddley
