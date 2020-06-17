@@ -8,7 +8,7 @@ User's Guide
 1. [[Multiple plots]]
 1. [[Multiple subplots]]
 1. [[Save Plot to a file]]
-1. [[Jupyter]]
+1. [[Jupyter Notebook]]
 
 For developers
 
