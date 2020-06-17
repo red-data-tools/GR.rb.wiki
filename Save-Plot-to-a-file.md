@@ -1,4 +1,4 @@
-## Save Plot to a image file
+## Save Plot object to a image file
 
 If you are using `GR::Plot`, call `savefig` method. 
 
@@ -24,6 +24,8 @@ You can add keyword values.
 GR.savefig('image.png', title: 'PNG')
 ```
 
+## Native GR
+
 If you are working with low-level API, use `beginprint` and `endprint`.
 
 ```ruby
@@ -34,7 +36,7 @@ GR.endprint
 
 Note: Note: The format of images and videos that can be output by GR.rb depends on the library you build. 
 
-## Save Plot to a video file
+## Save a video file
 
 Use `beginprint` and `endprint`. 
 
