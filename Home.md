@@ -8,7 +8,6 @@ Want to know how to use it?　See [[Plotting functions]] first.
 GR.rb is binding to the GR Framework originally written by kojix2.
 
 * Suport for Jupyter Notebook and Jupyter Lab. 
-* fiddle and fiddley
 
 ## About GR
 
