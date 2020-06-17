@@ -2,6 +2,8 @@ Welcome to GR.rb wiki!
 
 Please select the article in the sidebar on the right :arrow_right: :arrow_right: :arrow_right:
 
+If you don't know where to start, check out [[Plotting functions]].
+
 ## About GR
 
 GR is a cross-language visualization framework developed by Josef Heinen of the Julich Research Institute. 
