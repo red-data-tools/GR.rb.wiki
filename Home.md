@@ -16,5 +16,5 @@ GR is a cross-language visualization framework developed by Josef Heinen of the 
 
 * high speed
 * lightweight
-* Supports both 2D and 3D
+* Supports both 2D and 3D plots
 * actively developed
