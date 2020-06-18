@@ -2,6 +2,7 @@
 
 User's Guide
 
+1. [[Installing]]
 1. [[API overview]]
 1. [[Plotting functions]]
 1. [[Plot attributes]]
