@@ -14,7 +14,7 @@ Add this line to your application's Gemfile:
 gem 'ruby-gr'
 ```
 
-Or
+Or install yoursel
 
 ```sh
 gem install ruby-gr
