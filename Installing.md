@@ -1,8 +1,22 @@
 ## Installation
 
-```bash
-gem install ruby-gr
+GR.rb supports Ruby 2.4+.
+
+[Install GR](#gr-installation).
+
+Set environment variable GRDIR, if you have not already done. 
+
+```sh
+export GRDIR="/your/path/to/gr"
 ```
+
+Add this line to your application's Gemfile:
+
+```sh
+gem 'ruby-gr'
+```
+
+GR3 and GR::Plot require [numo-narray](https://github.com/ruby-numo/numo-narray).
 
 ## GR Installation
 
