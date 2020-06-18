@@ -14,6 +14,12 @@ Add this line to your application's Gemfile:
 gem 'ruby-gr'
 ```
 
+Or
+
+```sh
+gem install ruby-gr
+```
+
 GR3 and GR::Plot require [numo-narray](https://github.com/ruby-numo/numo-narray).
 
 ## GR Installation
