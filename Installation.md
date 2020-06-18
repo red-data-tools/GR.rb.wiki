@@ -1,6 +1,6 @@
 ## Installing a released gem
 
-[Install GR](#gr-installation).
+[Install GR](#gr-installation) first.
 
 Set environment variable GRDIR, if you have not already done. 
 
@@ -21,6 +21,15 @@ gem install ruby-gr
 ```
 
 GR3 and GR::Plot require [numo-narray](https://github.com/ruby-numo/numo-narray).
+
+## Installing form source
+
+```
+git clone https://github.com/red-data-tools/GR.rb
+cd GR.rb
+rake build
+rake install
+```
 
 ## GR Installation
 
