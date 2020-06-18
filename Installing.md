@@ -1,4 +1,4 @@
-## Installing an official release
+## Installation
 
 ```bash
 gem install ruby-gr
