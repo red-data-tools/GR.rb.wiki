@@ -2,7 +2,7 @@
 
 [Install GR](#gr-installation) first.
 
-Set environment variable GRDIR, if you have not already done. 
+Set environment variable GRDIR, if you have not already done.
 
 ```sh
 export GRDIR="/your/path/to/gr"
