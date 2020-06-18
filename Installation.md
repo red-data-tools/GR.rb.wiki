@@ -1,7 +1,5 @@
 ## Installing a released gem
 
-GR.rb supports Ruby 2.4+.
-
 [Install GR](#gr-installation).
 
 Set environment variable GRDIR, if you have not already done. 
