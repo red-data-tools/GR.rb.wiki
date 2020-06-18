@@ -22,6 +22,11 @@ gem install ruby-gr
 
 GR3 and GR::Plot require [numo-narray](https://github.com/ruby-numo/numo-narray).
 
+
+```sh
+gem install numo-narray
+```
+
 ## Installing form source
 
 ```
