@@ -13,6 +13,6 @@ User's Guide
 
 For developers
 
-1. [[
+1. [[I'm new to Ruby]]
 1. [[OverView of GR.rb]]
 1. [[How to Update GR.rb]]
