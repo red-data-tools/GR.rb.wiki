@@ -1,4 +1,4 @@
-## Installation
+## Installing released gem
 
 GR.rb supports Ruby 2.4+.
 
