@@ -3,6 +3,19 @@
 
 # Axis guides
 
+```ruby
+require 'gr/plot'
+require 'rdatasets'
+
+passenger = RDatasets.load(:datasets, :AirPassengers)
+time = passenger["time"]
+value = passenger["value"]
+
+GR.plot(time, value)
+```
+
+![plain](https://user-images.githubusercontent.com/5798442/85093930-79caef00-b228-11ea-8b27-6a7d1fb34d92.png)
+
 ## title
 Set the plot title as the string.
 
