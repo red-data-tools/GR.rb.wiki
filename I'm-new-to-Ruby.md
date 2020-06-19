@@ -32,14 +32,15 @@ bundle exec irb -r gr/plot
 # or bundle exec pry -r gr/plot
 ```
 
-Looks good?
+All right?
 Testing is easy. 
 
 ```sh
 bundle exec rake test
 ```
 
-Send us your pull requests!
+Looks good?
+Please send us your pull requests!
 
 ```sh
 git checkout -b kojix2-patch # s/kojix2/your_name/
