@@ -1,4 +1,4 @@
-## This is my first time with Ruby. How do I develop it?
+## I'm new to Ruby. How do I develop it?
 
 No problem. Now you are going to learn how to develop a ruby gem.
 
