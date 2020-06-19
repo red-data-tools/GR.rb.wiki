@@ -1,7 +1,9 @@
 * Currently the plot attributes are provided as a keyword argument.
 * This page is besed on [GRUtils.jl](https://heliosdrm.github.io/GRUtils.jl).
 
-# Axis guides
+## Getting ready
+
+Let's add the keyword argument to the plain plot below
 
 ```ruby
 require 'gr/plot'
@@ -16,10 +18,20 @@ GR.plot(time, value)
 
 ![plain](https://user-images.githubusercontent.com/5798442/85093930-79caef00-b228-11ea-8b27-6a7d1fb34d92.png)
 
+# Axis guides
+
 ## title
 Set the plot title as the string.
 
-## figsize size
+```ruby
+GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
+```
+
+![title](https://user-images.githubusercontent.com/5798442/85094148-05448000-b229-11ea-9ed9-fc660d966db1.png)
+
+## figsize
+
+## size
 
 ## xlabel, ylabel, zlabel
 Set the X, Y or Z axis labels as the string.
@@ -37,8 +49,6 @@ GR.plot(time, value,
         xlabel: 'Date',
         ylabel: "Passenger numbers (1000's)")
 ```
-
-![rdatasets](https://user-images.githubusercontent.com/5798442/83369024-dbe8bf00-a3f5-11ea-9ee8-8c3f9baaa80c.png)
 
 ## grid
 Draw or disable the grid of the current plot axes.
