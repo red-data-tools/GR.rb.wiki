@@ -16,4 +16,4 @@ Fiddley is a compatible layer for Fiddle and Ruby-FFI.
 
 GR.rb includes some of Fiddley's code.
 
-NOTE: Original Fiddley is BSD-2-Clause license. So this part of GR.rb is BSD-2-Clause license. Please be careful when changing the code or redistributing GR.rb.
+NOTE: The original Fiddley was licensed under the BSD-2-Clause license. That means this part of GR.rb is licensed under the BSD-2-Clause license. All other parts of GR.rb are licensed under the MIT license. Please be careful when redistributing GR.rb with modified code.
