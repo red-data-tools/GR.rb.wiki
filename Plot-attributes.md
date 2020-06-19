@@ -3,7 +3,7 @@
 
 ## Getting ready
 
-Let's add the keyword argument to the plain line plot below
+Let's add the keyword argument to the plain line plot below.
 
 ```ruby
 require 'gr/plot'
