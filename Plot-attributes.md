@@ -37,21 +37,22 @@ GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
 Set the X, Y or Z axis labels as the string.
 
 ```ruby
-require 'rdatasets'
-require 'gr/plot'
-
-passenger = RDatasets.datasets.AirPassengers
-time = passenger.at(0)
-value = passenger.at(1)
-
 GR.plot(time, value,
         title: 'Air Passenger numbers from 1949 to 1961',
         xlabel: 'Date',
         ylabel: "Passenger numbers (1000's)")
 ```
 
+![xlabel and ylabel](https://user-images.githubusercontent.com/5798442/85094318-7e43d780-b229-11ea-9b70-a81b380fd0ff.png)
+
 ## grid
 Draw or disable the grid of the current plot axes.
+
+```ruby
+GR.plot(time, value, grid: false)
+```
+
+![grid](https://user-images.githubusercontent.com/5798442/85094408-b1866680-b229-11ea-91e8-ab65bcd883c5.png)
 
 ## xticks
 
