@@ -1,3 +1,5 @@
+GR.rb uses Fiddle, not Ruby-FFI.
+
 ## Fiddle
 
 Fiddle is a simple libffi wrapper library. It is one of the Ruby Standard Library. So users do not need to install a new gem.
