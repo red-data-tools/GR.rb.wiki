@@ -14,6 +14,6 @@ Fiddley is a compatible layer for Fiddle and Ruby-FFI.
 
 * https://github.com/unak/fiddley
 
-GR.rb includes some of Fiddley's code.
+GR.rb contains some of Fiddley's code. But it's a bit different from the original Fiddley.
 
 NOTE: The original Fiddley was licensed under the BSD-2-Clause license. That means this part of GR.rb is licensed under the BSD-2-Clause license. All other parts of GR.rb are licensed under the MIT license. 
