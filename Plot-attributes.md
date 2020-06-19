@@ -4,6 +4,7 @@
 ## Getting ready
 
 Let's add the keyword argument to the plain line plot below.
+* https://github.com/kojix2/rdatasets
 
 ```ruby
 require 'gr/plot'
