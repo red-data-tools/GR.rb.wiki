@@ -129,6 +129,16 @@ GR.wireframe(volcano, xlabel: "X", ylabel: "Y", zlabel: "Z",
 ## xlim ylim zlim
 Set the limits for the plot axes.
 
+```ruby
+GR.plot(time, value, ylim: [0, 4000], xlim: [1920, 2020])
+```
+
+```ruby
+GR.wireframe(volcano, zlim: [80, 120])
+```
+
+![lim](https://user-images.githubusercontent.com/5798442/85197190-4e283180-b31a-11ea-9a2e-6e98bc03f788.png)
+
 ## ratio
 aspectratio
 
