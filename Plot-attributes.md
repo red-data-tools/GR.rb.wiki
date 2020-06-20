@@ -139,6 +139,12 @@ GR.wireframe(volcano, zlim: [80, 120])
 
 ![lim](https://user-images.githubusercontent.com/5798442/85197190-4e283180-b31a-11ea-9a2e-6e98bc03f788.png)
 
+```ruby
+GR.wireframe(volcano.clip(80,120), zlim: [80, 120])
+```
+
+![image](https://user-images.githubusercontent.com/5798442/85197339-57fe6480-b31b-11ea-92e7-4ba54ab098db.png)
+
 ## ratio
 aspectratio
 
