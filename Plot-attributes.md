@@ -39,10 +39,10 @@ GR.plot(time, value, figsize: [1, 1])
 ![figsize](https://user-images.githubusercontent.com/5798442/85188078-48612a80-b2df-11ea-9248-8e642a320cd3.png)
 
 ```ruby
-GR.plot(time, value, figsize: [5, 1])
+GR.plot(time, value, figsize: [6, 2])
 ```
 
-![image](https://user-images.githubusercontent.com/5798442/85188106-878f7b80-b2df-11ea-9fa7-cef8afc1bb7d.png)
+![figsize](https://user-images.githubusercontent.com/5798442/85188128-a988fe00-b2df-11ea-93d7-96710d7fe001.png)
 
 ## size
 
