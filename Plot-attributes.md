@@ -147,9 +147,6 @@ GR.wireframe(volcano.clip(80,120), zlim: [80, 120])
 
 ![image](https://user-images.githubusercontent.com/5798442/85197339-57fe6480-b31b-11ea-92e7-4ba54ab098db.png)
 
-## ratio
-aspectratio
-
 ## panzoom
 Pan/zoom the axes of the current plot.
 
