@@ -183,6 +183,15 @@ Not implemented: `movefocus`, `turncamera`
 ## xflip, yflip, zflip
 Reverse the direction of the X-axis, Y-axis or Z-axis, or set them back to their normal direction.
 
+```ruby
+GR.plot time, value, GR.subplot(2,2,1, xflip: false, yflip: false, label: "default",    location: 2)
+GR.plot time, value, GR.subplot(2,2,2, xflip: true,  yflip: false, label: "x flipped",  location: 1)
+GR.plot time, value, GR.subplot(2,2,3, xflip: false, yflip: true , label: "y fipped",   location: 3)
+GR.plot time, value, GR.subplot(2,2,4, xflip: true,  yflip: true , label: "x,y fipped", location: 4)
+```
+
+![flip](https://user-images.githubusercontent.com/5798442/85204927-d4f90080-b352-11ea-9007-c8d48101af3b.png)
+
 ## xlog, ylog, zlog
 Set the X-axis, Y-axis or Z-axis to be drawn in logarithmic scale, or in linear scale.
 
