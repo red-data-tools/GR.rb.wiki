@@ -159,26 +159,28 @@ Set the viewpoint of three-dimensional plots.
 Rotate the viewpoint of the current plot by angle degrees around the vertical axis of the scene, with respect to its current position.
 
 ```ruby
-require 'gr/plot'
-require 'rdatasets'
-
-volcano = RDatasets.datasets.volcano.to_matrix.to_a.transpose
-volcano = Numo::DFloat.cast(volcano)
-
-
 GR.beginprint("rot.gif")
               
-60.times do |i|
+30.times do |i|
   GR.wireframe(volcano, rotation: i * 3)
 end
 
 GR.endprint
 ```
 
-![rotation](https://user-images.githubusercontent.com/5798442/85204378-0c65ae00-b34f-11ea-8b22-cd3a92d56988.gif)
+![rotation](https://user-images.githubusercontent.com/5798442/85204543-2489fd00-b350-11ea-815c-f3a584afb2bc.gif)
 
 ## tilt
 Tilt (elevate) the viewpoint of the current plot by angle degrees over the horizontal plane, with respect to its current position.
+
+```ruby
+GR.beginprint("tilt.gif")
+30.times { |i|  GR.wireframe(volcano, tilt: i * 3) }
+30.times { |i|  GR.wireframe(volcano, tilt: 90 - i * 3) }
+GR.endprint
+```
+
+![tilt](https://user-images.githubusercontent.com/5798442/85204667-f527c000-b350-11ea-9188-0fbe07b12e50.gif)
 
 Not implemented: `movefocus`, `turncamera`
 
