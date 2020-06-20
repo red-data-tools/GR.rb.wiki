@@ -37,6 +37,8 @@ Note: When you do `require 'gr/plot'`, Matlab-style methods are added to the GR 
 
 ### GR - A module for calling native GR functions.
 
+2-D Plots and common 3-D Plots.
+
 ```ruby
 require 'gr'
 
@@ -46,6 +48,8 @@ GR.setwindow(0.0, 20.0, 0.0, 20.0)
 ```
 
 ### GR3 - A module for calling native GR3 functions.
+
+Complex 3D scenes.
 
 ```ruby
 require 'gr3'
