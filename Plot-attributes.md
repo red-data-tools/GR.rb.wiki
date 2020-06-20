@@ -120,7 +120,7 @@ GR.wireframe(volcano, xlabel: "X", ylabel: "Y", zlabel: "Z",
 ![xtics 3D](https://user-images.githubusercontent.com/5798442/85196047-6dbb5c00-b312-11ea-8ff0-51e1f2111017.png)
 
 
-## xticklabels
+## xticklabels yticklabels
 
 * Under development
 
