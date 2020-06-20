@@ -47,6 +47,8 @@ GR.setviewport(0.1, 0.9, 0.1, 0.9)
 GR.setwindow(0.0, 20.0, 0.0, 20.0)
 ```
 
+Note: The GR module does not depend on numo-narray. So even if you cannot compile native extensions for some reason, you can still use GR module. In that case, edit the gemspec and remove the numo-narray from the dependency.
+
 ### GR3 - A module for calling native GR3 functions.
 
 Complex 3D scenes.
