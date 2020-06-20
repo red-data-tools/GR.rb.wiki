@@ -3,7 +3,8 @@
 
 ## Getting ready
 
-Let's add the keyword argument to the plain line plot below.
+We will add keyword arguments to two simple graphs: one is a simple 2D line plot and the other is a 3D wireframe. Here, we use Rdatasets Gem to load the data.
+
 * https://github.com/kojix2/rdatasets
 
 ```ruby
@@ -18,6 +19,15 @@ GR.plot(time, value)
 ```
 
 ![plain](https://user-images.githubusercontent.com/5798442/85093930-79caef00-b228-11ea-8b27-6a7d1fb34d92.png)
+
+```ruby
+volcano = RDatasets.datasets.volcano.to_matrix.to_a.transpose
+volcano = Numo::DFloat.cast(volcano)
+
+GR.wireframe(volcano)
+```
+
+![volcano](https://user-images.githubusercontent.com/5798442/85188681-7fd1d600-b2e3-11ea-9438-90160f73f6f8.png)
 
 # Axis guides
 
