@@ -80,6 +80,11 @@ GR.plot(time, value,
 ```
 
 ![xlabel and ylabel](https://user-images.githubusercontent.com/5798442/85094318-7e43d780-b229-11ea-9b70-a81b380fd0ff.png)
+
+```ruby
+GR.wireframe(volcano, title: "Maunga Whau (Mt Eden)",
+                      xlabel: "X", ylabel: "Y", zlabel: "Z")
+```
 ![xyzlabels](https://user-images.githubusercontent.com/5798442/85188917-2ff40e80-b2e5-11ea-83a7-894e2c875bbd.png)
 
 ## grid
