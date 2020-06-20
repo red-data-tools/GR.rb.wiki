@@ -102,9 +102,21 @@ GR.wireframe(volcano, grid: false)
 
 ![grid](https://user-images.githubusercontent.com/5798442/85188982-c1fc1700-b2e5-11ea-96ab-0c86be0a021c.png)
 
-## xticks
+## xticks yticks zticks
+
+Set the minor intervals of the ticks for the X, Y or Z axis, and (optionally) the number of minor ticks between major ticks.
+
+```ruby
+GR.plot(time, value, xticks:[0.5, 4], yticks: [50, 2])
+```
 
 ![xtics 2D](https://user-images.githubusercontent.com/5798442/85195890-30a29a00-b311-11ea-8f84-7381729f1306.png)
+
+```ruby
+GR.wireframe(volcano, xlabel: "X", ylabel: "Y", zlabel: "Z",
+                      xticks: 11,  yticks: 13,  zticks: 17)
+```
+
 ![xtics 3D](https://user-images.githubusercontent.com/5798442/85196047-6dbb5c00-b312-11ea-8ff0-51e1f2111017.png)
 
 ## xticklabels
