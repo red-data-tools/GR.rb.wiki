@@ -96,6 +96,12 @@ GR.plot(time, value, grid: false)
 
 ![grid](https://user-images.githubusercontent.com/5798442/85094408-b1866680-b229-11ea-91e8-ab65bcd883c5.png)
 
+```ruby
+GR.wireframe(volcano, grid: false)
+```
+
+![grid](https://user-images.githubusercontent.com/5798442/85188982-c1fc1700-b2e5-11ea-96ab-0c86be0a021c.png)
+
 ## xticks
 
 ## xticklabels
