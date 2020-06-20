@@ -46,8 +46,10 @@ GR.plot(time, value, figsize: [6, 2])
 
 ## size
 
-Set the size of the window on the screen to be displayed in pixel size.
+Set the approximate size of the window on the screen to be displayed in pixel size.
 The default size is [600, 450].
+
+![size](https://user-images.githubusercontent.com/5798442/85188549-7300b280-b2e2-11ea-9ae8-5e9b3ea71401.png)
 
 ## xlabel, ylabel, zlabel
 Set the X, Y or Z axis labels as the string.
