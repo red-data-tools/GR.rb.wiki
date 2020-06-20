@@ -104,6 +104,9 @@ GR.wireframe(volcano, grid: false)
 
 ## xticks
 
+![xtics 2D](https://user-images.githubusercontent.com/5798442/85195890-30a29a00-b311-11ea-8f84-7381729f1306.png)
+![xtics 3D](https://user-images.githubusercontent.com/5798442/85196047-6dbb5c00-b312-11ea-8ff0-51e1f2111017.png)
+
 ## xticklabels
 
 # Axis dimensions
