@@ -33,7 +33,7 @@ List of vailable functions.
 [`imshow`](../wiki/Plotting-functions#imshow)
 [`isosurface`](../wiki/Plotting-functions#isosurface)
 
-Note: When you do `require 'gr/plot'`, Matlab-style methods are added to the GR module. And some native functions of GR modules will be overwritten by these methods. 
+Note: When you do `require 'gr/plot'`, Matlab-style methods are added to the GR module. And some native functions of GR modules will be overwritten by these methods. Keep in mind that these changes is not available in the yard document at the moment.
 
 ### GR - A module for calling native GR functions.
 
