@@ -7,6 +7,8 @@ We will add keyword arguments to two simple graphs: one is a simple 2D line plot
 
 * https://github.com/kojix2/rdatasets
 
+### Simple 2D line plot
+
 ```ruby
 require 'gr/plot'
 require 'rdatasets'
@@ -19,6 +21,8 @@ GR.plot(time, value)
 ```
 
 ![plain](https://user-images.githubusercontent.com/5798442/85093930-79caef00-b228-11ea-8b27-6a7d1fb34d92.png)
+
+### Simple 3D wireframe
 
 ```ruby
 volcano = RDatasets.datasets.volcano.to_matrix.to_a.transpose
