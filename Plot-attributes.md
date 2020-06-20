@@ -46,6 +46,8 @@ GR.plot(time, value, figsize: [6, 2])
 
 ## size
 
+The default size is [600, 450].
+
 ## xlabel, ylabel, zlabel
 Set the X, Y or Z axis labels as the string.
 
