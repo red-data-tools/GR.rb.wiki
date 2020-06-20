@@ -133,6 +133,8 @@ Set the limits for the plot axes.
 GR.plot(time, value, ylim: [0, 4000], xlim: [1920, 2020])
 ```
 
+![lim](https://user-images.githubusercontent.com/5798442/85197611-28e8f280-b31d-11ea-897c-b7ae83f228f0.png)
+
 ```ruby
 GR.wireframe(volcano, zlim: [80, 120])
 ```
