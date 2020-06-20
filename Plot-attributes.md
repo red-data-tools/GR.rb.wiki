@@ -126,7 +126,7 @@ GR.wireframe(volcano, xlabel: "X", ylabel: "Y", zlabel: "Z",
 
 # Axis dimensions
 
-## xlim
+## xlim ylim zlim
 Set the limits for the plot axes.
 
 ## ratio
