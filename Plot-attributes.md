@@ -32,6 +32,18 @@ GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
 
 ## figsize
 
+```ruby
+GR.plot(time, value, figsize: [1, 1])
+```
+
+![figsize](https://user-images.githubusercontent.com/5798442/85188078-48612a80-b2df-11ea-9248-8e642a320cd3.png)
+
+```ruby
+GR.plot(time, value, figsize: [5, 1])
+```
+
+![image](https://user-images.githubusercontent.com/5798442/85188106-878f7b80-b2df-11ea-9fa7-cef8afc1bb7d.png)
+
 ## size
 
 ## xlabel, ylabel, zlabel
