@@ -249,6 +249,11 @@ Not implemented: `geometrykinds`, `colorbar`
 ## background
 Add a custom background color to the current figure.
 
+```ruby
+GR.plot(time, value, "wp", backgroundcolor: 1)
+```
+![image](https://user-images.githubusercontent.com/5798442/85218803-9efe5f80-b3d8-11ea-9034-d80eec261ded.png)
+
 ## colormap
 Set or retrieve the values of the current colormap.
 
