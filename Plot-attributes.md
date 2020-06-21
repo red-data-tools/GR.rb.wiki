@@ -211,6 +211,8 @@ GR.wireframe volcano -100, zlog: true
 ```
 ![zlog](https://user-images.githubusercontent.com/5798442/85217556-3bbb0000-b3cd-11ea-8e64-18ed3fc11f50.png)
 
+complete nonsense. 
+
 Not implemented: `radians`
 
 # Geometry guides
