@@ -237,6 +237,11 @@ Set the legend of the plot, using a series of labels.
 
 In GRUtils `legend`
 
+![location](https://user-images.githubusercontent.com/5798442/85218096-d3bae880-b3d1-11ea-89bb-b2ac63c6fa68.png)
+![location](https://user-images.githubusercontent.com/5798442/85218101-d9b0c980-b3d1-11ea-8e93-4472f1688660.png)
+![location](https://user-images.githubusercontent.com/5798442/85218108-dddce700-b3d1-11ea-94ec-a22a993bf805.png)
+![location](https://user-images.githubusercontent.com/5798442/85218110-e33a3180-b3d1-11ea-932a-da5122f9bff3.png)
+
 Not implemented: `geometrykinds`, `colorbar`
 
 # Colors
