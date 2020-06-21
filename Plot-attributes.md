@@ -191,6 +191,26 @@ GR.plot time, value, GR.subplot(2,1,2, ylabel: "ylog", ylog: true)
 ```
 ![ylog](https://user-images.githubusercontent.com/5798442/85216787-eaf2d980-b3c3-11ea-930f-f5b49984bb96.png)
 
+```ruby
+GR.wireframe volcano xlog: true
+```
+![xlog](https://user-images.githubusercontent.com/5798442/85217473-8f791980-b3cc-11ea-94f6-752ce243637c.png)
+
+```ruby
+GR.wireframe volcano ylog: true
+```
+![ylog](https://user-images.githubusercontent.com/5798442/85217484-a586da00-b3cc-11ea-8d21-648ff58c9905.png)
+
+```ruby
+GR.wireframe volcano xlog: true, ylog: true
+```
+![xylog](https://user-images.githubusercontent.com/5798442/85217487-b0416f00-b3cc-11ea-81eb-30069dd9dcb3.png)
+
+```ruby
+GR.wireframe volcano -100, zlog: true
+```
+![zlog](https://user-images.githubusercontent.com/5798442/85217556-3bbb0000-b3cd-11ea-8e64-18ed3fc11f50.png)
+
 Not implemented: `radians`
 
 # Geometry guides
