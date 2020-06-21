@@ -185,6 +185,12 @@ GR.wireframe volcano, GR.subplot(2,2,4, xflip: true,  yflip: true )
 ## xlog, ylog, zlog
 Set the X-axis, Y-axis or Z-axis to be drawn in logarithmic scale, or in linear scale.
 
+```ruby
+GR.plot time, value, GR.subplot(2,1,1, ylabel: "Y")
+GR.plot time, value, GR.subplot(2,1,2, ylabel: "ylog", ylog: true)
+```
+![ylog](https://user-images.githubusercontent.com/5798442/85216787-eaf2d980-b3c3-11ea-930f-f5b49984bb96.png)
+
 Not implemented: `radians`
 
 # Geometry guides
