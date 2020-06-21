@@ -246,7 +246,7 @@ Not implemented: `geometrykinds`, `colorbar`
 
 # Colors
 
-## background
+## backgroundcolor
 Add a custom background color to the current figure.
 
 ```ruby
