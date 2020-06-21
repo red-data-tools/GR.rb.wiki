@@ -2,13 +2,11 @@
 * This page is besed on [GRUtils.jl](https://heliosdrm.github.io/GRUtils.jl).
 
 ## Getting ready
-
 We will add keyword arguments to two simple graphs: one is a simple 2D line plot and the other is a 3D wireframe. Here, we use Rdatasets Gem to load the data.
 
 * https://github.com/kojix2/rdatasets
 
 ### Simple 2D line plot
-
 ```ruby
 require 'gr/plot'
 require 'rdatasets'
@@ -23,7 +21,6 @@ GR.plot(time, value)
 ![plain](https://user-images.githubusercontent.com/5798442/85093930-79caef00-b228-11ea-8b27-6a7d1fb34d92.png)
 
 ### Simple 3D wireframe
-
 ```ruby
 volcano = RDatasets.datasets.volcano.to_matrix.to_a.transpose
 volcano = Numo::DFloat.cast(volcano)
@@ -39,9 +36,8 @@ GR.wireframe(volcano)
 Set the plot title as the string.
 
 ```ruby
-GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
+GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')```
 ```
-
 ![title](https://user-images.githubusercontent.com/5798442/85094148-05448000-b229-11ea-9ed9-fc660d966db1.png)
 
 ## figsize
@@ -49,13 +45,11 @@ GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
 ```ruby
 GR.plot(time, value, figsize: [1, 1])
 ```
-
 ![figsize](https://user-images.githubusercontent.com/5798442/85188078-48612a80-b2df-11ea-9248-8e642a320cd3.png)
 
 ```ruby
 GR.plot(time, value, figsize: [6, 2])
 ```
-
 ![figsize](https://user-images.githubusercontent.com/5798442/85188128-a988fe00-b2df-11ea-93d7-96710d7fe001.png)
 
 ## size
@@ -66,7 +60,6 @@ The default size is [600, 450].
 ```ruby
 GR.plot(time, value, size: [480, 360])
 ```
-
 ![size](https://user-images.githubusercontent.com/5798442/85188549-7300b280-b2e2-11ea-9ae8-5e9b3ea71401.png)
 
 ## xlabel, ylabel, zlabel
@@ -78,7 +71,6 @@ GR.plot(time, value,
         xlabel: 'Date',
         ylabel: "Passenger numbers (1000's)")
 ```
-
 ![xlabel and ylabel](https://user-images.githubusercontent.com/5798442/85094318-7e43d780-b229-11ea-9b70-a81b380fd0ff.png)
 
 ```ruby
@@ -93,13 +85,11 @@ Draw or disable the grid of the current plot axes.
 ```ruby
 GR.plot(time, value, grid: false)
 ```
-
 ![grid](https://user-images.githubusercontent.com/5798442/85094408-b1866680-b229-11ea-91e8-ab65bcd883c5.png)
 
 ```ruby
 GR.wireframe(volcano, grid: false)
 ```
-
 ![grid](https://user-images.githubusercontent.com/5798442/85188982-c1fc1700-b2e5-11ea-96ab-0c86be0a021c.png)
 
 ## xticks yticks zticks
@@ -109,14 +99,12 @@ Set the minor intervals of the ticks for the X, Y or Z axis, and (optionally) th
 ```ruby
 GR.plot(time, value, xticks:[0.5, 4], yticks: [50, 2])
 ```
-
 ![xtics 2D](https://user-images.githubusercontent.com/5798442/85195890-30a29a00-b311-11ea-8f84-7381729f1306.png)
 
 ```ruby
 GR.wireframe(volcano, xlabel: "X", ylabel: "Y", zlabel: "Z",
                       xticks: 11,  yticks: 13,  zticks: 17)
 ```
-
 ![xtics 3D](https://user-images.githubusercontent.com/5798442/85196047-6dbb5c00-b312-11ea-8ff0-51e1f2111017.png)
 
 
@@ -132,19 +120,16 @@ Set the limits for the plot axes.
 ```ruby
 GR.plot(time, value, ylim: [0, 4000], xlim: [1920, 2020])
 ```
-
 ![lim](https://user-images.githubusercontent.com/5798442/85197611-28e8f280-b31d-11ea-897c-b7ae83f228f0.png)
 
 ```ruby
 GR.wireframe(volcano, zlim: [80, 120])
 ```
-
 ![lim](https://user-images.githubusercontent.com/5798442/85197190-4e283180-b31a-11ea-9a2e-6e98bc03f788.png)
 
 ```ruby
 GR.wireframe(volcano.clip(80,120), zlim: [80, 120])
 ```
-
 ![image](https://user-images.githubusercontent.com/5798442/85197339-57fe6480-b31b-11ea-92e7-4ba54ab098db.png)
 
 ## panzoom
@@ -163,7 +148,6 @@ Rotate the viewpoint of the current plot by angle degrees around the vertical ax
   GR.wireframe(volcano, rotation: i * 3)
 end
 ```
-
 ![rotation](https://user-images.githubusercontent.com/5798442/85204543-2489fd00-b350-11ea-815c-f3a584afb2bc.gif)
 
 ## tilt
@@ -173,7 +157,6 @@ Tilt (elevate) the viewpoint of the current plot by angle degrees over the horiz
 30.times { |i|  GR.wireframe(volcano, tilt: i * 3) }
 30.times { |i|  GR.wireframe(volcano, tilt: 90 - i * 3) }
 ```
-
 ![tilt](https://user-images.githubusercontent.com/5798442/85204667-f527c000-b350-11ea-9188-0fbe07b12e50.gif)
 
 Not implemented: `movefocus`, `turncamera`
@@ -189,8 +172,15 @@ GR.plot time, value, GR.subplot(2,2,2, xflip: true,  yflip: false, label: "x fli
 GR.plot time, value, GR.subplot(2,2,3, xflip: false, yflip: true , label: "y fipped",   location: 3)
 GR.plot time, value, GR.subplot(2,2,4, xflip: true,  yflip: true , label: "x,y fipped", location: 4)
 ```
+![flip 2D](https://user-images.githubusercontent.com/5798442/85204927-d4f90080-b352-11ea-9007-c8d48101af3b.png)
 
-![flip](https://user-images.githubusercontent.com/5798442/85204927-d4f90080-b352-11ea-9007-c8d48101af3b.png)
+```ruby
+GR.wireframe volcano, GR.subplot(2,2,1, xflip: false, yflip: false)
+GR.wireframe volcano, GR.subplot(2,2,2, xflip: true,  yflip: false)
+GR.wireframe volcano, GR.subplot(2,2,3, xflip: false, yflip: true )
+GR.wireframe volcano, GR.subplot(2,2,4, xflip: true,  yflip: true )
+```
+![flip 3D](https://user-images.githubusercontent.com/5798442/85215857-32c03380-b3b9-11ea-83fe-d19d9a1d16cb.png)
 
 ## xlog, ylog, zlog
 Set the X-axis, Y-axis or Z-axis to be drawn in logarithmic scale, or in linear scale.
