@@ -245,3 +245,6 @@ Set or retrieve the values of the current colormap.
 https://github.com/red-data-tools/GR.rb/blob/master/examples/colormaps.rb
 
 ![colormap](https://user-images.githubusercontent.com/5798442/85218899-b9850880-b3d9-11ea-88c7-d223dc7bf6bc.png)
+
+![colormap](https://user-images.githubusercontent.com/5798442/85219838-ea693b80-b3e1-11ea-8589-3f43c5f05766.png)
+![colormap](https://user-images.githubusercontent.com/5798442/85219912-6feceb80-b3e2-11ea-967b-e86d63805305.png)
