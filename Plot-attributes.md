@@ -220,21 +220,6 @@ Not implemented: `radians`
 ## location
 Set the legend of the plot, using a series of labels.
 
-* 0	"none"
-* 1	"upper right"
-* 2	"upper left"
-* 3	"lower left"
-* 4	"lower right"
-* 5	"right"
-* 6	"center left"
-* 7	"center right"
-* 8	"lower center"
-* 9	"upper center"
-* 10	"center"
-* 11	"outer upper right"
-* 12	"outer center right"
-* 13	"outer lower right"
-
 In GRUtils `legend`
 
 ![location](https://user-images.githubusercontent.com/5798442/85218096-d3bae880-b3d1-11ea-89bb-b2ac63c6fa68.png)
