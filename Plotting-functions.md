@@ -1,4 +1,4 @@
-## GR::Plot - A simple, matlab-style API.
+## GR::Plot - A simple, matlab-style API
 
 [`plot`](Plotting-functions#plot)
 [`step`](Plotting-functions#step)
