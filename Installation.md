@@ -8,16 +8,8 @@ Set environment variable GRDIR, if you have not already done.
 export GRDIR="/your/path/to/gr"
 ```
 
-Add this line to your application's Gemfile:
-
 ```sh
-gem 'ruby-gr'
-```
-
-Or install on your local computer.
-
-```sh
-gem install ruby-gr
+gem　install ruby-gr
 ```
 
 ## Installing form source
