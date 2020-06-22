@@ -25,7 +25,7 @@ rake install
 
 ### Installing an official release (recommended)
 
-Download the [latest release](https://github.com/sciapp/gr/releases).
+The easiest way to get GR is to download a statically linked binary from the GR github [latest release](https://github.com/sciapp/gr/releases).
 
 Set environment variable GRDIR.
 
