@@ -1,3 +1,5 @@
+## GR::Plot - A simple, matlab-style API
+
 * Currently the plot attributes are provided as a keyword argument.
 * This page is besed on [GRUtils.jl](https://heliosdrm.github.io/GRUtils.jl).
 
