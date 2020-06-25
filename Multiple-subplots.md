@@ -14,7 +14,22 @@ GR.step    x, y, GR.subplot(2, 2, 3)
 GR.plot    x, y, GR.subplot(2, 2, 4)
 ```
 
-![](https://user-images.githubusercontent.com/5798442/80975253-cfa42d00-8e5c-11ea-8f75-4644a861002a.png)
+![subplot](https://user-images.githubusercontent.com/5798442/80975253-cfa42d00-8e5c-11ea-8f75-4644a861002a.png)
+
+```
+require 'gr/plot'
+
+x = [1,2,3,4,5,6,7,8,9,10]
+y = x.shuffle
+
+GR.scatter x, y, GR.subplot(5, 5, [2, 4])
+GR.plot    x, y, GR.subplot(5, 5, [6, 16])
+GR.step    x, y, GR.subplot(5, 5, [10, 20])
+GR.barplot x, y, GR.subplot(5, 5, [7, 19])
+GR.stem    x, y, GR.subplot(5, 5, [22, 24])
+```
+
+![subplot](https://user-images.githubusercontent.com/5798442/85655808-fbb88d80-b6ea-11ea-96bd-ae48c7e8e10d.png)
 
 `subplot` returns a simple hash like this. 
 
@@ -30,6 +45,9 @@ if n==1 `clear=>true` else `clear=>false`
 ## A customized example
 
 ```ruby
+require 'gr/plot'
+DFloat = Numo::DFloat
+
 ax = DFloat.new(20_000).rand_norm
 ay = DFloat.new(20_000).rand_norm
 bx = DFloat.new(20_000).rand_norm(3)
