@@ -26,3 +26,21 @@ GR.subplot(2,2,1)
 Why does the GR.rb subplot simply return a Hash, unlike GR.jl? This is because the position of the subplot is better when it can be fine-tuned by a human being. Tweak the position of the subplot by changing the numbers in the Hash.
 
 if n==1 `clear=>true` else `clear=>false`
+
+```ruby
+ax = DFloat.new(20_000).rand_norm
+ay = DFloat.new(20_000).rand_norm
+bx = DFloat.new(20_000).rand_norm(3)
+by = DFloat.new(20_000).rand_norm(3)
+cx = DFloat.new(20_000).rand_norm(3)
+cy = DFloat.new(20_000).rand_norm(-3)
+
+x = DFloat.hstack [ax, bx, cx]
+y = DFloat.hstack [ay, by, cy]
+
+GR.shade x, y, subplot: [0.02, 0.2, 0.8, 0.98], clear: true, update: false
+GR.histogram x, subplot: [0.135, 0.89, 0.8, 0.98], clear: false, nbins: 50, update: false
+GR.histogram y, subplot: [0.02, 0.2, 0.0, 0.82], horizontal: true, xflip: true, nbins: 50, grid: false, clear: false, update: false
+GR.hexbin x, y, subplot: [0.12, 1.0, 0.0, 0.82], clear: false, update: true
+sleep 1.5
+```
