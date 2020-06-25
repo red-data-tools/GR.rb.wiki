@@ -27,6 +27,8 @@ Why does the GR.rb subplot simply return a Hash, unlike GR.jl? This is because t
 
 if n==1 `clear=>true` else `clear=>false`
 
+## A customized example
+
 ```ruby
 ax = DFloat.new(20_000).rand_norm
 ay = DFloat.new(20_000).rand_norm
@@ -44,3 +46,5 @@ GR.histogram y, subplot: [0.02, 0.2, 0.0, 0.82], horizontal: true, xflip: true, 
 GR.hexbin x, y, subplot: [0.12, 1.0, 0.0, 0.82], clear: false, update: true
 sleep 1.5
 ```
+
+![subplot](https://user-images.githubusercontent.com/5798442/85652560-11778400-b6e6-11ea-971e-60c85097f6ab.png)
