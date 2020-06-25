@@ -20,7 +20,7 @@ GR.plot    x, y, GR.subplot(2, 2, 4)
 
 ### Example 2
 
-```
+```ruby
 require 'gr/plot'
 
 x = [1,2,3,4,5,6,7,8,9,10]
