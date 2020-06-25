@@ -2,6 +2,8 @@
 
 You can use the `subplot` method.
 
+### Example 1
+
 ```ruby
 require 'gr/plot'
 
@@ -15,6 +17,8 @@ GR.plot    x, y, GR.subplot(2, 2, 4)
 ```
 
 ![subplot](https://user-images.githubusercontent.com/5798442/80975253-cfa42d00-8e5c-11ea-8f75-4644a861002a.png)
+
+### Example 2
 
 ```
 require 'gr/plot'
