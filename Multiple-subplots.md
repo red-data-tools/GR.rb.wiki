@@ -44,6 +44,8 @@ GR.subplot(2,2,1)
 
 Why does the GR.rb subplot simply return a Hash, unlike GR.jl? This is because the position of the subplot is better when it can be fine-tuned by a human being. Tweak the position of the subplot by changing the numbers in the Hash.
 
+The update and clear flag are determined by these simple rules.
+
 * if n==1 `clear=>true` else `clear=>false`
 * if n==end `update=>true` else `update=>false`
 
