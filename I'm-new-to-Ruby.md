@@ -1,5 +1,7 @@
 ## I'm new to Ruby. How do I develop it?
 
+![Ruby](https://www.ruby-lang.org/images/header-ruby-logo.png)
+
 No problem. Now you are going to learn how to develop a ruby gem.
 
 First, clone the GR.rb repository. 
