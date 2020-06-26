@@ -30,7 +30,7 @@ GR.scatter x, y, GR.subplot(5, 5, [2, 4])
 GR.plot    x, y, GR.subplot(5, 5, [6, 16])
 GR.step    x, y, GR.subplot(5, 5, [10, 20])
 GR.barplot x, y, GR.subplot(5, 5, [7, 19])
-GR.stem    x, y, GR.subplot(5, 5, [22, 24])
+GR.stem    x, y, GR.subplot(5, 5, [22, 24], update: true)
 ```
 
 ![subplot](https://user-images.githubusercontent.com/5798442/85655808-fbb88d80-b6ea-11ea-96bd-ae48c7e8e10d.png)
