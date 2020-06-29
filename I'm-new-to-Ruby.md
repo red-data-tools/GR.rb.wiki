@@ -4,14 +4,11 @@
 
 No problem. Now you are going to learn how to develop a ruby gem.
 
-First, clone the GR.rb repository. 
+First, fork and clone the GR.rb repository. 
 
 ```sh
-git clone https://github.com/red-data-tools/GR.rb
+git clone https://github.com/your_name/GR.rb
 cd GR.rb
-
-git remote set-url origin https://github.com/kojix2/GR.rb # s/kojix2/your_name/
-git remote set-url upstream https://github.com/red-data-tools/GR.rb
 ```
 
 Then, install dependencies with [bundler](https://bundler.io). 
