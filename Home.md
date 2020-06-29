@@ -1,4 +1,4 @@
-Welcome to GR.rb wiki!
+![Welcome to GR.rb wiki!](https://user-images.githubusercontent.com/5798442/85968275-9bce2980-b9ff-11ea-9ed8-be38928b4a94.png)
 
 Please select the article in the sidebar on the right :arrow_right: :arrow_right: :arrow_right:
 
