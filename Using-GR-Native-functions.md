@@ -6,6 +6,11 @@ See Official GR reference...
 
 ### GR
 
+* workstation
+* window
+* viewport
+* axes
+
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
