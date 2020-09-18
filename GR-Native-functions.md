@@ -7,8 +7,8 @@ See Official GR reference...
 ### GR
 
 * workstation
-* window
 * viewport
+* window
 * axes
 
 * `GR.updatews`
