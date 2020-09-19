@@ -103,6 +103,42 @@ See Official GR reference...
 
 * [Fonts](https://gr-framework.org/fonts.html)
 
+| Index  | Name                                |                                                                             |
+|--------|-------------------------------------|-----------------------------------------------------------------------------|
+| 101    | Times Roman                         | ![img](https://gr-framework.org/_images/TimesRoman.png)                     |
+| 102    | Times Italic                        | ![img](https://gr-framework.org/_images/TimesItalic.png)                    |
+| 103    | Times Bold                          | ![img](https://gr-framework.org/_images/TimesBold.png)                      |
+| 104    | Times Bold Italic                   | ![img](https://gr-framework.org/_images/TimesBoldItalic.png)                |
+| 105    | Helvetica                           | ![img](https://gr-framework.org/_images/Helvetica.png)                      |
+| 106    | Helvetica Oblique                   | ![img](https://gr-framework.org/_images/HelveticaOblique.png)               |
+| 107    | Helvetica Bold                      | ![img](https://gr-framework.org/_images/HelveticaBold.png)                  |
+| 108    | Helvetica Bold Oblique              | ![img](https://gr-framework.org/_images/HelveticaBoldOblique.png)           |
+| 109    | Courier                             | ![img](https://gr-framework.org/_images/Courier.png)                        |
+| 110    | Courier Oblique                     | ![img](https://gr-framework.org/_images/CourierOblique.png)                 |
+| 111    | Courier Bold                        | ![img](https://gr-framework.org/_images/CourierBold.png)                    |
+| 112    | Courier Bold Oblique                | ![img](https://gr-framework.org/_images/CourierBoldOblique.png)             |
+| 113    | Symbol                              | ![img](https://gr-framework.org/_images/Symbol.png)                         |
+| 114    | Bookman Light                       | ![img](https://gr-framework.org/_images/BookmanLight.png)                   |
+| 115    | Bookman Light Italic                | ![img](https://gr-framework.org/_images/BookmanLightItalic.png)             |
+| 116    | Bookman Demi                        | ![img](https://gr-framework.org/_images/BookmanDemi.png)                    |
+| 117    | Bookman Demi Italic                 | ![img](https://gr-framework.org/_images/BookmanDemiItalic.png)              |
+| 118    | New Century Schoolbook Roman        | ![img](https://gr-framework.org/_images/NewCenturySchoolbookRoman.png)      |
+| 119    | New Century Schoolbook Italic       | ![img](https://gr-framework.org/_images/NewCenturySchoolbookItalic.png)     |
+| 120    | New Century Schoolbook Bold         | ![img](https://gr-framework.org/_images/NewCenturySchoolbookBold.png)       |
+| 121    | New Century Schoolbook Bold Italic  | ![img](https://gr-framework.org/_images/NewCenturySchoolbookBoldItalic.png) |
+| 122    | Avantgarde Book                     | ![img](https://gr-framework.org/_images/AvantgardeBook.png)                 |
+| 123    | Avantgarde Book Oblique             | ![img](https://gr-framework.org/_images/AvantgardeBookOblique.png)          |
+| 124    | Avantgarde Demi                     | ![img](https://gr-framework.org/_images/AvantgardeDemi.png)                 |
+| 125    | Avantgarde Demi Oblique             | ![img](https://gr-framework.org/_images/AvantgardeDemiOblique.png)          |
+| 126    | Palatino Roman                      | ![img](https://gr-framework.org/_images/PalatinoRoman.png)                  |
+| 127    | Palatino Italic                     | ![img](https://gr-framework.org/_images/PalatinoItalic.png)                 |
+| 128    | Palatino Bold                       | ![img](https://gr-framework.org/_images/PalatinoBold.png)                   |
+| 129    | Palatino Bold Italic                | ![img](https://gr-framework.org/_images/PalatinoBoldItalic.png)             |
+| 130    | Zapf Chancery Medium Italic         | ![img](https://gr-framework.org/_images/ZapfChanceryMediumItalic.png)       |
+| 131    | Zapf Dingbats                       | ![img](https://gr-framework.org/_images/ZapfDingbats.png)                   |
+| 232    | Computer Modern                     | ![img](https://gr-framework.org/_images/ComputerModern.png)                 |
+| 233    | DejaVu Sans                         | ![img](https://gr-framework.org/_images/DejavuSans.png)                     |
+
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
