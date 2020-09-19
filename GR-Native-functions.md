@@ -15,6 +15,8 @@ See Official GR reference...
 
 * [Line Types](https://gr-framework.org/linetypes.html)
 
+* [Marker Types](https://gr-framework.org/markertypes.html)
+
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
