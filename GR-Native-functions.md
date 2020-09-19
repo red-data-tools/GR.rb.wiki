@@ -2,7 +2,12 @@ See Official GR reference...
 
 * https://gr-framework.org/
 
-## Useful native functions
+### Basic
+
+* GR.setviewport
+* GR.setwindow
+* GR.axes
+* GR.updatews
 
 ### GR
 
