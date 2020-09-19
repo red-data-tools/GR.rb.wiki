@@ -61,6 +61,46 @@ See Official GR reference...
 
 * [Marker Types](https://gr-framework.org/markertypes.html)
 
+| Index  | Marker Type                 | Image                                                        | Description                           |
+|--------|-----------------------------|--------------------------------------------------------------|---------------------------------------|
+| 1      | MARKERTYPE_DOT              | ![img](https://gr-framework.org/_images/dot.png)             | Smallest displayable dot              |
+| 2      | MARKERTYPE_PLUS             | ![img](https://gr-framework.org/_images/plus.png)            | Plus sign                             |
+| 3      | MARKERTYPE_ASTERISK         | ![img](https://gr-framework.org/_images/asterisk.png)        | Asterisk                              |
+| 4      | MARKERTYPE_CIRCLE           | ![img](https://gr-framework.org/_images/circle.png)          | Hollow circle                         |
+| 5      | MARKERTYPE_DIAGONAL_CROSS   | ![img](https://gr-framework.org/_images/diagonal_cross.png)  | Diagonal cross                        |
+| -1     | MARKERTYPE_SOLID_CIRCLE     | ![img](https://gr-framework.org/_images/solid_circle.png)    | Filled circle                         |
+| -2     | MARKERTYPE_TRIANGLE_UP      | ![img](https://gr-framework.org/_images/triangle_up.png)     | Hollow triangle pointing upward       |
+| -3     | MARKERTYPE_SOLID_TRI_UP     | ![img](https://gr-framework.org/_images/solid_tri_up.png)    | Filled triangle pointing upward       |
+| -4     | MARKERTYPE_TRIANGLE_DOWN    | ![img](https://gr-framework.org/_images/triangle_down.png)   | Hollow triangle pointing downward     |
+| -5     | MARKERTYPE_SOLID_TRI_DOWN   | ![img](https://gr-framework.org/_images/solid_tri_down.png)  | Filled triangle pointing downward     |
+| -6     | MARKERTYPE_SQUARE           | ![img](https://gr-framework.org/_images/square.png)          | Hollow square                         |
+| -7     | MARKERTYPE_SOLID_SQUARE     | ![img](https://gr-framework.org/_images/solid_square.png)    | Filled square                         |
+| -8     | MARKERTYPE_BOWTIE           | ![img](https://gr-framework.org/_images/bowtie.png)          | Hollow bowtie                         |
+| -9     | MARKERTYPE_SOLID_BOWTIE     | ![img](https://gr-framework.org/_images/solid_bowtie.png)    | Filled bowtie                         |
+| -10    | MARKERTYPE_HOURGLASS        | ![img](https://gr-framework.org/_images/hourglass.png)       | Hollow hourglass                      |
+| -11    | MARKERTYPE_SOLID_HGLASS     | ![img](https://gr-framework.org/_images/solid_hglass.png)    | Filled hourglass                      |
+| -12    | MARKERTYPE_DIAMOND          | ![img](https://gr-framework.org/_images/diamond.png)         | Hollow diamond                        |
+| -13    | MARKERTYPE_SOLID_DIAMOND    | ![img](https://gr-framework.org/_images/solid_diamond.png)   | Filled Diamond                        |
+| -14    | MARKERTYPE_STAR             | ![img](https://gr-framework.org/_images/star.png)            | Hollow star                           |
+| -15    | MARKERTYPE_SOLID_STAR       | ![img](https://gr-framework.org/_images/solid_star.png)      | Filled Star                           |
+| -16    | MARKERTYPE_TRI_UP_DOWN      | ![img](https://gr-framework.org/_images/tri_up_down.png)     | Hollow triangles pointing up and down |
+| -17    | MARKERTYPE_SOLID_TRI_RIGHT  | ![img](https://gr-framework.org/_images/solid_tri_right.png) | Filled triangle point right           |
+| -18    | MARKERTYPE_SOLID_TRI_LEFT   | ![img](https://gr-framework.org/_images/solid_tri_left.png)  | Filled triangle pointing left         |
+| -19    | MARKERTYPE_HOLLOW_PLUS      | ![img](https://gr-framework.org/_images/hollow_plus.png)     | Hollow plus sign                      |
+| -20    | MARKERTYPE_SOLID_PLUS       | ![img](https://gr-framework.org/_images/solid_plus.png)      | Solid plus sign                       |
+| -21    | MARKERTYPE_PENTAGON         | ![img](https://gr-framework.org/_images/pentagon.png)        | Pentagon                              |
+| -22    | MARKERTYPE_HEXAGON          | ![img](https://gr-framework.org/_images/hexagon.png)         | Hexagon                               |
+| -23    | MARKERTYPE_HEPTAGON         | ![img](https://gr-framework.org/_images/heptagon.png)        | Heptagon                              |
+| -24    | MARKERTYPE_OCTAGON          | ![img](https://gr-framework.org/_images/octagon.png)         | Octagon                               |
+| -25    | MARKERTYPE_STAR_4           | ![img](https://gr-framework.org/_images/star_4.png)          | 4-pointed star                        |
+| -26    | MARKERTYPE_STAR_5           | ![img](https://gr-framework.org/_images/star_5.png)          | 5-pointed star (Pentagram)            |
+| -27    | MARKERTYPE_STAR_6           | ![img](https://gr-framework.org/_images/star_6.png)          | 6-pointed star (Hexagram)             |
+| -28    | MARKERTYPE_STAR_7           | ![img](https://gr-framework.org/_images/star_7.png)          | 7-pointed star (Heptagram)            |
+| -29    | MARKERTYPE_STAR_8           | ![img](https://gr-framework.org/_images/star_8.png)          | 8-pointed star (Octagram)             |
+| -30    | MARKERTYPE_VLINE            | ![img](https://gr-framework.org/_images/vline.png)           | Vertical line                         |
+| -31    | MARKERTYPE_HLINE            | ![img](https://gr-framework.org/_images/hline.png)           | Horizontal line                       |
+| -32    | MARKERTYPE_OMARK            | ![img](https://gr-framework.org/_images/omark.png)           | O-mark                                |
+
 * [Fonts](https://gr-framework.org/fonts.html)
 
 * `GR.updatews`
