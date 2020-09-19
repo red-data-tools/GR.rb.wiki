@@ -46,18 +46,18 @@ See Official GR reference...
 
 | Index  | Marker Type               |   |
 |--------|---------------------------|---|
-| 1      | LINETYPE_SOLID            |   |
-| 2      | LINETYPE_DASHED           |   |
-| 3      | LINETYPE_DOTTED           |   |
-| 4      | LINETYPE_DASHED_DOTTED    |   |
-| -1     | LINETYPE_DASH_2_DOT       |   |
-| -2     | LINETYPE_DASH_3_DOT       |   |
-| -3     | LINETYPE_LONG_DASH        |   |
-| -4     | LINETYPE_LONG_SHORT_DASH  |   |
-| -5     | LINETYPE_SPACED_DASH      |   |
-| -6     | LINETYPE_SPACED_DOT       |   |
-| -7     | LINETYPE_DOUBLE_DOT       |   |
-| -8     | LINETYPE_TRIPLE_DOT       |   |
+| 1      | LINETYPE_SOLID            |![solid](https://gr-framework.org/_images/solid.png)   |
+| 2      | LINETYPE_DASHED           |![dashed](https://gr-framework.org/_images/dashed.png)   |
+| 3      | LINETYPE_DOTTED           |![dotted](https://gr-framework.org/_images/dotted.png)   |
+| 4      | LINETYPE_DASHED_DOTTED    |![dashed_dotted](https://gr-framework.org/_images/dashed_dotted.png)   |
+| -1     | LINETYPE_DASH_2_DOT       |![dash_2_dot](https://gr-framework.org/_images/dash_2_dot.png)   |
+| -2     | LINETYPE_DASH_3_DOT       |![dash_3_dot](https://gr-framework.org/_images/dash_3_dot.png)   |
+| -3     | LINETYPE_LONG_DASH        |![long_dash](https://gr-framework.org/_images/long_dash.png)   |
+| -4     | LINETYPE_LONG_SHORT_DASH  |![long_short_dash](https://gr-framework.org/_images/long_short_dash.png)   |
+| -5     | LINETYPE_SPACED_DASH      |![spaced_dash](https://gr-framework.org/_images/spaced_dash.png)   |
+| -6     | LINETYPE_SPACED_DOT       |![spaced_dot](https://gr-framework.org/_images/spaced_dot.png)   |
+| -7     | LINETYPE_DOUBLE_DOT       |![double_dot](https://gr-framework.org/_images/double_dot.png)   |
+| -8     | LINETYPE_TRIPLE_DOT       |![triple_dot](https://gr-framework.org/_images/triple_dot.png)   |
 
 * [Marker Types](https://gr-framework.org/markertypes.html)
 
