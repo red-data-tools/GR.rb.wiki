@@ -13,6 +13,8 @@ See Official GR reference...
 * window
 * axes
 
+* [Line Types](https://gr-framework.org/linetypes.html)
+
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
