@@ -137,7 +137,7 @@ See Official GR reference...
 | 130    | Zapf Chancery Medium Italic         | ![img](https://gr-framework.org/_images/ZapfChanceryMediumItalic.png)       |
 | 131    | Zapf Dingbats                       | ![img](https://gr-framework.org/_images/ZapfDingbats.png)                   |
 | 232    | Computer Modern                     | ![img](https://gr-framework.org/_images/ComputerModern.png)                 |
-| 233    | DejaVu Sans                         | ![img](https://gr-framework.org/_images/DejavuSans.png)                     |
+| 233    | DejaVu Sans                         | ![img](https://gr-framework.org/_images/DejaVuSans.png)                     |
 
 * `GR.updatews`
 * `GR.clearws`
