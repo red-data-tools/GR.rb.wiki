@@ -14,6 +14,30 @@ See Official GR reference...
 * workstation
   * [Workstation Types](https://gr-framework.org/workstations.html)
 
+| Plugin      | GKS_WSTYPE       | File Type |
+|-------------|------------------|-----------|
+| built-in    | pdf / 102        | PDF       |
+| built-in    | ps / 62          | PS        |
+| built-in    | eps / 62         | EPS       |
+| videoplugin | gif / 130        | GIF       |
+| videoplugin | mov / 120        | MOV       |
+| videoplugin | mp4 / 160        | MP4       |
+| videoplugin | webm / 161       | WEBM      |
+| videoplugin | ogg / 162        | OGG       |
+| gsplugin    | bmp / 320        | BMP       |
+| cairoplugin | bmp / 145        | BMP       |
+| gsplugin    | jpg / jpeg / 321 | JPEG      |
+| cairoplugin | jpg / jpeg / 144 | JPEG      |
+| gsplugin    | png / 322        | PNG       |
+| cairoplugin | png / 140        | PNG       |
+| gsplugin    | tif / tiff / 323 | TIFF      |
+| cairoplugin | tif / tiff / 146 | TIFF      |
+| figplugin   | fig / 370        | FIG       |
+| svgplugin   | svg / 382        | SVG       |
+| wmfplugin   | wmf / 390        | WMF       |
+| htmplugin   | html / 430       | HTML      |
+| pgfplugin   | pgf / 314        | PGF       |
+
 * viewport
 * window
 * axes
