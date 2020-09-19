@@ -23,4 +23,4 @@ rake install
 
 ## GR Installation
 
-See README
+See [README](https://github.com/red-data-tools/GR.rb#gr-installation) for details.
