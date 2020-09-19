@@ -12,7 +12,11 @@ GR.rb is binding to the GR Framework originally written by kojix2.
 
 ## About GR
 
-GR is a cross-language visualization framework developed by Josef Heinen of the Julich Research Institute. 
+> GR was developed by the Scientific IT-Systems group at the Peter Grünberg Institute at Forschungszentrum Jülich. The main development has been done by Josef Heinen who currently maintains the software.
+
+> GR3 is a software library for simple visualization of 3D scenes. It was developed by Florian Rhiem as part of his bachelor’s thesis. GR3 is written in C and can also be used from Python or Julia through a wrapper module.
+
+https://gr-framework.org/about.html
 
 * high speed
 * lightweight
