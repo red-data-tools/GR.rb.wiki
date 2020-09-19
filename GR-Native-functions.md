@@ -22,3 +22,5 @@ See Official GR reference...
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
+
+* [Environment Variables](https://gr-framework.org/environment_variables.html)
