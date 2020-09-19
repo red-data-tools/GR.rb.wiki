@@ -17,6 +17,8 @@ See Official GR reference...
 
 * [Marker Types](https://gr-framework.org/markertypes.html)
 
+* [Fonts](https://gr-framework.org/fonts.html)
+
 * `GR.updatews`
 * `GR.clearws`
 * `GR.text`
