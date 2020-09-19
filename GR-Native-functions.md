@@ -7,6 +7,8 @@ See Official GR reference...
 ### GR
 
 * workstation
+  * [Workstation Types](https://gr-framework.org/workstations.html)
+
 * viewport
 * window
 * axes
