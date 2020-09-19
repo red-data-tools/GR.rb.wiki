@@ -8,6 +8,9 @@ See Official GR reference...
 * GR.setwindow
 * GR.axes
 * GR.updatews
+* GR.clearws
+
+* GR.text
 
 ### GR
 
@@ -138,9 +141,5 @@ See Official GR reference...
 | 131    | Zapf Dingbats                       | ![img](https://gr-framework.org/_images/ZapfDingbats.png)                   |
 | 232    | Computer Modern                     | ![img](https://gr-framework.org/_images/ComputerModern.png)                 |
 | 233    | DejaVu Sans                         | ![img](https://gr-framework.org/_images/DejaVuSans.png)                     |
-
-* `GR.updatews`
-* `GR.clearws`
-* `GR.text`
 
 * [Environment Variables](https://gr-framework.org/environment_variables.html)
