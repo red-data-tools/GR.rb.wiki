@@ -28,13 +28,10 @@ See Official GR reference...
   - major_y (Integer) — Unitless integer values specifying the number of minor tick intervals between major tick marks. Values of 0 or 1 imply no minor ticks. Negative values specify no labels will be drawn for the associated axis.
   - tick_size (Numeric) — The length of minor tick marks specified in a normalized device coordinate unit. Major tick marks are twice as long as minor tick marks. A negative value reverses the tick marks on the axes from inward facing to outward facing (or vice versa).
 
-* GR.updatews
-* GR.clearws
+* `GR.updatews`
+* `GR.clearws`
 
-* GR.text
-
-
-
+* `GR.text`
 
 ### workstation
 
