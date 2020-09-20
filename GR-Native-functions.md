@@ -12,9 +12,11 @@ See Official GR reference...
 
 * GR.text
 
-### GR
 
-* workstation
+
+
+### workstation
+
   * [Workstation Types](https://gr-framework.org/workstations.html)
 
 | Plugin      | GKS_WSTYPE       | File Type |
@@ -41,9 +43,7 @@ See Official GR reference...
 | htmplugin   | html / 430       | HTML      |
 | pgfplugin   | pgf / 314        | PGF       |
 
-* viewport
-* window
-* axes
+### Line Types
 
 * [Line Types](https://gr-framework.org/linetypes.html)
 
@@ -61,6 +61,8 @@ See Official GR reference...
 | -6     | LINETYPE_SPACED_DOT       |![spaced_dot](https://gr-framework.org/_images/spaced_dot.png)          |
 | -7     | LINETYPE_DOUBLE_DOT       |![double_dot](https://gr-framework.org/_images/double_dot.png)          |
 | -8     | LINETYPE_TRIPLE_DOT       |![triple_dot](https://gr-framework.org/_images/triple_dot.png)          |
+
+### Marker Types
 
 * [Marker Types](https://gr-framework.org/markertypes.html)
 
@@ -103,6 +105,8 @@ See Official GR reference...
 | -30    | MARKERTYPE_VLINE            | ![img](https://gr-framework.org/_images/vline.png)           | Vertical line                         |
 | -31    | MARKERTYPE_HLINE            | ![img](https://gr-framework.org/_images/hline.png)           | Horizontal line                       |
 | -32    | MARKERTYPE_OMARK            | ![img](https://gr-framework.org/_images/omark.png)           | O-mark                                |
+
+### Fonts
 
 * [Fonts](https://gr-framework.org/fonts.html)
 
