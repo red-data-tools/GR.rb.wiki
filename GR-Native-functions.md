@@ -2,11 +2,32 @@ See Official GR reference...
 
 * https://gr-framework.org/
 
-### Basic
+### Basics
 
-* GR.setviewport
-* GR.setwindow
-* GR.axes
+* `GR.setviewport(xmin, xmax, ymin, ymax)`
+  - xmin (Numeric) — The left horizontal coordinate of the viewport.
+  - xmax (Numeric) — The right horizontal coordinate of the viewport (0 <= `xmin` < `xmax` <= 1).
+  - ymin (Numeric) — The bottom vertical coordinate of the viewport.
+  - ymax (Numeric) — The top vertical coordinate of the viewport (0 <= `ymin` < `ymax` <= 1).
+
+
+* `GR.setwindow(xmin, xmax, ymin, ymax)`
+  
+  - xmin (Numeric) — The left horizontal coordinate of the window (`xmin` < `xmax`).
+  - xmax (Numeric) — The right horizontal coordinate of the window.
+  - ymin (Numeric) — The bottom vertical coordinate of the window (`ymin` < `ymax`).
+  - ymax (Numeric) — The top vertical coordinate of the window.
+
+
+* `GR.axes` or `GR.axes2d`
+  - x_tick (Numeric) — The interval between minor tick marks on the X axis.
+  - y_tick (Numeric) — The interval between minor tick marks on the Y axis.
+  - x_org (Numeric) — The world coordinates of the origin (point of intersection) of the X axis.
+  - y_org (Numeric) — The world coordinates of the origin (point of intersection) of the Y axis.
+  - major_x (Integer) — Unitless integer values specifying the number of minor tick intervals between major tick marks. Values of 0 or 1 imply no minor ticks. Negative values specify no labels will be drawn for the associated axis.
+  - major_y (Integer) — Unitless integer values specifying the number of minor tick intervals between major tick marks. Values of 0 or 1 imply no minor ticks. Negative values specify no labels will be drawn for the associated axis.
+  - tick_size (Numeric) — The length of minor tick marks specified in a normalized device coordinate unit. Major tick marks are twice as long as minor tick marks. A negative value reverses the tick marks on the axes from inward facing to outward facing (or vice versa).
+
 * GR.updatews
 * GR.clearws
 
