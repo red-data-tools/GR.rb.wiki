@@ -2,14 +2,14 @@
 
 [Install GR](#gr-installation) first.
 
+```sh
+gem　install ruby-gr
+```
+
 Set environment variable GRDIR, if you have not already done.
 
 ```sh
 export GRDIR="/your/path/to/gr"
-```
-
-```sh
-gem　install ruby-gr
 ```
 
 ## Installing form source
