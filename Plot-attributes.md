@@ -259,3 +259,44 @@ GR.contourf(volcano, colormap: 40)
 GR.contourf(volcano, colormap: 1)
 ```
 ![colormap](https://user-images.githubusercontent.com/5798442/85219838-ea693b80-b3e1-11ea-8589-3f43c5f05766.png)
+
+# Font
+
+`GR::Plot::FONT`
+
+|Name                           |     |
+|-------------------------------|-----|
+|Times_Roman                    | 101 |
+|Times_Italic                   | 102 |
+|Times_Bold                     | 103 |
+|Times_BoldItalic               | 104 |
+|Helvetica_Regular              | 105 |
+|Helvetica_Oblique              | 106 |
+|Helvetica_Bold                 | 107 |
+|Helvetica_BoldOblique          | 108 |
+|Courier_Regular                | 109 |
+|Courier_Oblique                | 110 |
+|Courier_Bold                   | 111 |
+|Courier_BoldOblique            | 112 |
+|Symbol                         | 113 |
+|Bookman_Light                  | 114 |
+|Bookman_LightItalic            | 115 |
+|Bookman_Demi                   | 116 |
+|Bookman_DemiItalic             | 117 |
+|NewCenturySchlbk_Roman         | 118 |
+|NewCenturySchlbk_Italic        | 119 |
+|NewCenturySchlbk_Bold          | 120 |
+|NewCenturySchlbk_BoldItalic    | 121 |
+|AvantGarde_Book                | 122 |
+|AvantGarde_BookOblique         | 123 |
+|AvantGarde_Demi                | 124 |
+|AvantGarde_DemiOblique         | 125 |
+|Palatino_Roman                 | 126 |
+|Palatino_Italic                | 127 |
+|Palatino_Bold                  | 128 |
+|Palatino_BoldItalic            | 129 |
+|ZapfChancery_MediumItalic      | 130 |
+|ZapfDingbats                   | 131 |
+|CMUSerif-Math                  | 232 |
+|DejaVuSans                     | 233 |
+|PingFangSC                     | 234 |
