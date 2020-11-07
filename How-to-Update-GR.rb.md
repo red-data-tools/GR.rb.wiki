@@ -11,6 +11,8 @@
  * https://github.com/sciapp/gr/blob/master/lib/gr/gr.h
  * https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h
 
+ * [GR.jl](https://github.com/jheinen/GR.jl)
+
 4. Update `lib/ffi.rb` in GR, GR3, GRM.
 
 5. Update `gr.rb` and `gr3.rb`.
