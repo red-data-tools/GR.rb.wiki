@@ -1,6 +1,6 @@
 ## Workflow
 
-1. New version of sciapp/gr is released.
+1. New version of [sciapp/gr](https://github.com/sciapp/gr) is released.
 
 2. Update packages
     1. Homebrew: Send pull request to homebrew-core to update `libgr` package (optional).
