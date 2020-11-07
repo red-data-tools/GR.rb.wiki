@@ -12,6 +12,7 @@
     * https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h
     * [GR.jl](https://github.com/jheinen/GR.jl)
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
+    * [python-gr](https://github.com/sciapp/python-gr)
 
 4. Update `lib/ffi.rb` in GR, GR3, GRM.
 
