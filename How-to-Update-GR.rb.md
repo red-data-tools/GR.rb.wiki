@@ -3,7 +3,7 @@
 1. New version of [sciapp/gr](https://github.com/sciapp/gr) is released.
 
 2. Update packages
-    1. Homebrew: Send pull request to homebrew-core to update `libgr` package (optional).
+    1. Homebrew: Send pull request to [homebrew-core](https://github.com/Homebrew/homebrew-core) to update `libgr` package (optional).
     1. Linux: Update the red-data-tools packages (optilnal).
     1. Windows: Update the MINGW package (optional).
 
