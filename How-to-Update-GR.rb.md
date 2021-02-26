@@ -4,7 +4,7 @@
 
 2. Update packages
     1. Homebrew: Send pull request to [homebrew-core](https://github.com/Homebrew/homebrew-core) to update `libgr` package (optional).
-    1. Linux: Update the [red-data-tools packages](https://github.com/red-data-tools/packages.red-data-tools.org) (optilnal).
+    1. Linux: Update the [red-data-tools](https://github.com/red-data-tools/packages.red-data-tools.org) packages (optilnal).
     1. Windows: Update the [MINGW](https://github.com/msys2/MINGW-packages) package (optional).
 
 3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
