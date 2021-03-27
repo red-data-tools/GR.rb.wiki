@@ -1,1 +1,2 @@
-* Use `map` instead of `map!`
+Duck typing
+  * Use `map` instead of `map!`
