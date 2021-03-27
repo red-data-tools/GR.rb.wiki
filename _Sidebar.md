@@ -22,5 +22,5 @@ For developers
 
 1. [[I'm new to Ruby]]
 1. [[OverView of GR.rb]]
-1. [[Fiddle]]
+1. [[Fiddle and Fiddely]]
 1. [[How to Update GR.rb]]
