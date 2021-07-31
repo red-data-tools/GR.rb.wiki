@@ -25,4 +25,4 @@ For developers
 1. [[Fiddle and Fiddely]]
 1. [[How to Update GR.rb]]
 1. [[Numo::NArray]]
-1. [[debug]]
+1. [[Debugging]]
