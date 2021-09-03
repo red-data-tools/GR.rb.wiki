@@ -1,6 +1,6 @@
 ## Workflow
 
-The following workflow is designed to help you maintain GR.rb even when you are not getting enough sleep.
+The following workflow is written so that you can maintain GR.rb even if you are not getting enough sleep.
 
 1. New version of [sciapp/gr](https://github.com/sciapp/gr) is released.
 
@@ -21,22 +21,22 @@ The following workflow is designed to help you maintain GR.rb even when you are 
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
     * [python-gr](https://github.com/sciapp/python-gr)
 
-* Fiddle's implicit type conversion
-  * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
-  * You do not need to convert the `String`.
-  * Be careful if you want to pass an array or a pointer as an argument. 
-
-* GR.rb's implicit type conversion
-  * Arrays are converted to the default type. 
-  * If the argument type is not the default type, you must convert it manually. 
-  * You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
-
-* GR.rb DSL
-  * `inquiry` methods are provided for passing a pointer as an argument. 
-  * If you need a "pointer of pointer", you have to handle it yourself.
-
 6. Add some tests if possible.
 
 7. Leave it for a few days to check if sciapp team does not release a minor update. 
 
 8. Release a new version of the gem.
+
+## Fiddle's implicit type conversion
+  * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
+  * You do not need to convert the `String`.
+  * Be careful if you want to pass an array or a pointer as an argument. 
+
+## GR.rb's implicit type conversion
+  * Arrays are converted to the default type. 
+  * If the argument type is not the default type, you must convert it manually. 
+  * You can use GRCommonUtils methods such as `int`, `float`, `double`, and `uint` for this purpose.
+
+## GR.rb DSL
+  * `inquiry` methods are provided for passing a pointer as an argument. 
+  * If you need a "pointer of pointer", you have to handle it yourself.
