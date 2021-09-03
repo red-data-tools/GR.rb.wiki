@@ -8,16 +8,16 @@
     1. Windows: Update the [MINGW](https://github.com/msys2/MINGW-packages) package (optional).
 
 3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
+
+4. Update `lib/ffi.rb` in GR, GR3, GRM.
     * https://github.com/sciapp/gr/blob/master/lib/gr/gr.h
     * https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h
     * https://github.com/sciapp/gr/tree/master/lib/grm
+
+5. Update `gr.rb` and `gr3.rb`.
     * [GR.jl](https://github.com/jheinen/GR.jl)
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
     * [python-gr](https://github.com/sciapp/python-gr)
-
-4. Update `lib/ffi.rb` in GR, GR3, GRM.
-
-5. Update `gr.rb` and `gr3.rb`.
 
 * Fiddle's implicit type conversion
   * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
