@@ -1,5 +1,7 @@
 ## Workflow
 
+The following workflow is designed to help you maintain GR.rb even when you are not getting enough sleep.
+
 1. New version of [sciapp/gr](https://github.com/sciapp/gr) is released.
 
 2. Update packages
