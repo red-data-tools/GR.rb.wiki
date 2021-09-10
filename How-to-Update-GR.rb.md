@@ -18,6 +18,7 @@ The following workflow is written so that you can maintain GR.rb even if you are
 
 5. Update `gr.rb` and `gr3.rb`.
     * [GR.jl](https://github.com/jheinen/GR.jl)
+        * https://github.com/jheinen/GR.jl/compare
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
     * [python-gr](https://github.com/sciapp/python-gr)
 
