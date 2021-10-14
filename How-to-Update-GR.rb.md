@@ -42,5 +42,6 @@ The following workflow is written so that you can maintain GR.rb even if you are
   * `inquiry` methods are provided for passing a pointer as an argument. 
   * If you need a "pointer of pointer", you have to handle it yourself.
 
-The CI of Github Actions takes about 20 minutes.
-If you put [skip ci] in the commit message, you can skip ci.
+## CI
+  * The CI of Github Actions takes about 20 minutes.
+  * If you put [skip ci] in the commit message, you can skip ci.
