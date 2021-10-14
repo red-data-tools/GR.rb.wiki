@@ -10,6 +10,7 @@ The following workflow is written so that you can maintain GR.rb even if you are
     1. Linux: Update the [red-data-tools](https://github.com/red-data-tools/packages.red-data-tools.org) packages (optilnal).
 
 3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
+    * https://github.com/sciapp/gr/compare/
 
 4. Update `lib/ffi.rb` in GR, GR3, GRM.
     * [gr.h](https://github.com/sciapp/gr/blob/master/lib/gr/gr.h) [[blame](https://github.com/sciapp/gr/blame/master/lib/gr/gr.h)]
