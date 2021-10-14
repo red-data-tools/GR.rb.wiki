@@ -12,7 +12,7 @@ The following workflow is written so that you can maintain GR.rb even if you are
 3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
 
 4. Update `lib/ffi.rb` in GR, GR3, GRM.
-    * https://github.com/sciapp/gr/blob/master/lib/gr/gr.h
+    * https://github.com/sciapp/gr/blob/master/lib/gr/gr.h [blame](https://github.com/sciapp/gr/blame/master/lib/gr/gr.h)
     * https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h
     * https://github.com/sciapp/gr/tree/master/lib/grm
 
