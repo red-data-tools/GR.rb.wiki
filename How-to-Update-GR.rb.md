@@ -9,25 +9,22 @@ The following workflow is written so that you can maintain GR.rb even if you are
     1. Windows: Update the [MINGW](https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-gr) package (optional).
     1. Linux: Update the [red-data-tools](https://github.com/red-data-tools/packages.red-data-tools.org) packages (optilnal).
 
-3. Review file changes in `sciapp/gr`, `GR.jl`, `python-gr`
-    * https://github.com/sciapp/gr/compare/
-
-4. Update `lib/ffi.rb` in GR, GR3, GRM.
+3. Update `lib/ffi.rb` in GR, GR3, GRM.
     * [gr.h](https://github.com/sciapp/gr/blob/master/lib/gr/gr.h) [[blame](https://github.com/sciapp/gr/blame/master/lib/gr/gr.h)]
     * [gr3.h](https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h) [[blame](https://github.com/sciapp/gr/blame/master/lib/gr3/gr3.h)]
     * [grm](https://github.com/sciapp/gr/tree/master/lib/grm)
 
-5. Update `gr.rb` and `gr3.rb`.
+4. Update `gr.rb` and `gr3.rb`.
     * [GR.jl](https://github.com/jheinen/GR.jl)
         * https://github.com/jheinen/GR.jl/compare
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
     * [python-gr](https://github.com/sciapp/python-gr)
 
-6. Add some tests if possible.
+5. Add some tests if possible.
 
-7. Leave it for a few days to check if sciapp team does not release a minor update. 
+6. Leave it for a few days to check if sciapp team does not release a minor update. 
 
-8. Release a new version of the gem.
+7. Release a new version of the gem.
 
 ## Fiddle's implicit type conversion
   * Ruby's `Integer` and `Float` are automatically converted to C types: `int`, `float`, and `double`.
