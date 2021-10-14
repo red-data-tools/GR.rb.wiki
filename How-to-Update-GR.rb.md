@@ -14,7 +14,7 @@ The following workflow is written so that you can maintain GR.rb even if you are
 4. Update `lib/ffi.rb` in GR, GR3, GRM.
     * https://github.com/sciapp/gr/blob/master/lib/gr/gr.h [[blame](https://github.com/sciapp/gr/blame/master/lib/gr/gr.h)]
     * https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h [[blame](https://github.com/sciapp/gr/blame/master/lib/gr3/gr3.h)]
-    * https://github.com/sciapp/gr/tree/master/lib/grm [[blame](https://github.com/sciapp/gr/blame/master/lib/grm/grm.h)]
+    * https://github.com/sciapp/gr/tree/master/lib/grm
 
 5. Update `gr.rb` and `gr3.rb`.
     * [GR.jl](https://github.com/jheinen/GR.jl)
