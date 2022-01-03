@@ -7,7 +7,6 @@ The following workflow is written so that you can maintain GR.rb even if you are
 2. Update packages
     1. Homebrew: Send pull request to [homebrew-core](https://github.com/Homebrew/homebrew-core/issues?q=libgr) to update `libgr` package (optional).
     1. Windows: Update the [MINGW](https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-gr) package (optional).
-    1. Linux: Update the [red-data-tools](https://github.com/red-data-tools/packages.red-data-tools.org) packages (optilnal).
 
 3. Update `lib/ffi.rb` in GR, GR3, GRM.
     * https://github.com/sciapp/gr/compare/
