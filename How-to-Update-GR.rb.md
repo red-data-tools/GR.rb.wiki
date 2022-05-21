@@ -1,6 +1,4 @@
-## Workflow
-
-The following workflow is written so that you can maintain GR.rb even if you are not getting enough sleep.
+The following workflow is written so that you can maintain GR.rb even if you are sleepy.
 
 1. New version of [sciapp/gr](https://github.com/sciapp/gr) is released.
 
