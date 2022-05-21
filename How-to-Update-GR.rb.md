@@ -13,8 +13,9 @@ The following workflow is written so that you can maintain GR.rb even if you are
     * [gr.h](https://github.com/sciapp/gr/blob/master/lib/gr/gr.h) [[blame](https://github.com/sciapp/gr/blame/master/lib/gr/gr.h)]
     * [gr3.h](https://github.com/sciapp/gr/blob/master/lib/gr3/gr3.h) [[blame](https://github.com/sciapp/gr/blame/master/lib/gr3/gr3.h)]
     * [grm](https://github.com/sciapp/gr/tree/master/lib/grm)
+    * Some nice scripts are in `scripts` directory.
 
-4. Update `gr.rb` and `gr3.rb`.
+4. Update `gr.rb` and `gr3.rb`. (gr/plot)
     * [GR.jl](https://github.com/jheinen/GR.jl)
         * https://github.com/jheinen/GR.jl/compare
     * [GRUtils.jl](https://github.com/heliosdrm/GRUtils.jl)
