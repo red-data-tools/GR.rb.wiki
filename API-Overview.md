@@ -7,7 +7,7 @@ require 'gr/plot'
 GR.plot(x, y)
 ```
 
-List of vailable functions.
+List of available functions.
 
 [`plot`](../Plotting-functions#plot)
 [`step`](../wiki/Plotting-functions#step)
