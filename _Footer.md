@@ -1,1 +1,0 @@
-Be careful when posting links to this wiki. The name of the page may be changed very often.
