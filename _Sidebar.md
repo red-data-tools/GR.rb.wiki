@@ -20,7 +20,7 @@ GR Native functions
 
 For developers
 
-1. [[How to Update GR.rb]]
+1. [[How to update GR.rb]]
 1. [[I'm new to Ruby]]
 1. [[OverView of GR.rb]]
 1. [[Fiddle and Fiddely]]
