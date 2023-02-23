@@ -1,18 +1,18 @@
 ## Installing a released gem
 
-[Install GR](#gr-installation) first.
+First, [install GR](#gr-installation).
 
 ```sh
 gem　install ruby-gr
 ```
 
-Set environment variable GRDIR, if you have not already done.
+Set the environment variable GRDIR, if you have not already done so:
 
 ```sh
 export GRDIR="/your/path/to/gr"
 ```
 
-## Installing form source
+## Installing from source
 
 ```
 git clone https://github.com/red-data-tools/GR.rb
