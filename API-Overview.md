@@ -1,6 +1,6 @@
-There are two different approaches to plotting with GR.rb. One way is to call Matlab-like APIs. The other is to call GR/GR3 native functions. We are planning to prepare a more object-oriented interface based on GRUtils.jl in the future.
+There are two different approaches to plotting with GR.rb. One way is to call Matlab-like APIs. The other is to call GR/GR3 native functions. 
 
-### GR::Plot - A simple, matlab-style API. 
+### GR::Plot - A simple, Matlab-style API. 
 
 ```ruby
 require 'gr/plot'
