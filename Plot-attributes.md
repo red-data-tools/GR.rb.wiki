@@ -38,7 +38,7 @@ GR.wireframe(volcano)
 Set the plot title as the string.
 
 ```ruby
-GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')```
+GR.plot(time, value, title: 'Air Passenger numbers from 1949 to 1961')
 ```
 ![title](https://user-images.githubusercontent.com/5798442/85094148-05448000-b229-11ea-9ed9-fc660d966db1.png)
 
